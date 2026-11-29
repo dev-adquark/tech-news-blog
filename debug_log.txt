@@ -5381,3 +5381,44 @@ Known facts:
 
 Write the blog post now.
 
+=== Pipeline run 2026-11-29T15:58:56.599043 UTC ===
+
+MODE: evergreen
+
+DISCOVERED EVERGREEN TOPIC: identity and access management trends
+
+SOURCE COLLECTION URL: https://newsapi.org/v2/everything (q='identity and access management trends')
+
+SOURCE COLLECTION STATUS: 200
+
+SOURCE COLLECTION BODY: {"status":"ok","totalResults":72,"articles":[{"source":{"id":null,"name":"Socialmediaexaminer.com"},"author":"Michael Stelzner","title":"Meta Ads Testing, YouTube Analysis, and Industry News","description":"Here’s a recap of the most important insights, trends, and updates you need to know about today! Catch up in minutes and go into the rest of the week prepared. In today’s edition: Meta ads testing protocol YouTube metrics changes Follow along on The Road to 3…","url":"https://www.socialmediaexaminer.com/?p=280953","urlToImage":"https://www.socialmediaexaminer.com/wp-content/uploads/2018/11/NewBack.png","publishedAt":"2026-11-03T10:30:00Z","content":"How YouTube’s New View Count Changes Your Video Strategy\r\nYouTube changed what counts as a view, and your numbers may look better than ever while your leads and sales stay the same. Justin Brown, the… [+10885 chars]"},{"source":{"id":null,"name":"Jmis.org"},"author":"yeonwook.kim@gmail.com","title":"Reddit Migration's Impact on Lemmy (2023)","description":"Decentralized alternatives like Mastodon and Lemmy are gaining popularity in response to growing complaints about centralized social media platforms such as Twitter and Reddit, which frequently prioritize business interests over user experience. This study em…","url":"https://www.jmis.org/archive/view_article?pid=jmis-10-4-333","urlToImage":"http://www.jmis.org/journal/jmis/jmis-10-4/gif/jmis-10-4-333-g1.gif","publishedAt":"2026-11-11T16:35:38Z","content":"I. INTRODUCTION\r\nIn recent years, the use of social media platforms, such as Facebook, YouTube, and TikTok, has increased exponentially, with a notable surge occurring during the COVID-19 pandemic. H… [+54933 chars]"},{"source":{"id":null,"name":"Nature.com"},"author":"Martin Kahanec, Naomi Ellemers, Adam Izdebski, Rafal M. Łukasik, Dimitra Simeonidou, Rémy Slama, Mangala Srinivas","title":"How democracy depends on science — and must protect it","description":"Verified information from trusted experts is crucial to help the public and governments navigate rapid changes and increasing complexity.","url":"https://www.nature.com/articles/d41586-026-03510-4","urlToImage":"https://media.nature.com/lw1200/magazine-assets/d41586-026-03510-4/d41586-026-03510-4_53913510.jpg","publishedAt":"2026-11-03T00:00:00Z","content":"For scientists, thoughts about democracy can feel distant from their work. Yet, around the world, governments are limiting academic freedom and interfering with decisions about what research
+
+BRIEF: {
+  "mode": "evergreen",
+  "angle": "identity and access management trends",
+  "facts": [
+    "- Meta Ads Testing, YouTube Analysis, and Industry News \u2014 Here\u2019s a recap of the most important insights, trends, and updates you need to know about today! Catch up in minutes and go into the rest of the week prepared. In today\u2019s edition: Meta ads testing protocol YouTube metrics changes Follow along on The Road to 3\u2026",
+    "- Most consumers aren\u2019t ready to let AI agents shop unsupervised \u2014 Customer control, account security and ease of use are influencing the adoption of AI agents that make purchases, book services and access personal information, according to Okta\u2019s 2026 Customer Identity Trends Report. Consumers\u2019 willingness to delegate depen\u2026"
+  ],
+  "sources": [
+    {
+      "name": "Socialmediaexaminer.com",
+      "url": "https://www.socialmediaexaminer.com/?p=280953"
+    },
+    {
+      "name": "Help Net Security",
+      "url": "https://www.helpnetsecurity.com/2026/11/05/okta-ai-customer-experiences-report/"
+    }
+  ]
+}
+
+GENERATION PROMPT (user):
+Mode: evergreen
+Angle/topic: identity and access management trends
+
+Known facts:
+- Meta Ads Testing, YouTube Analysis, and Industry News — Here’s a recap of the most important insights, trends, and updates you need to know about today! Catch up in minutes and go into the rest of the week prepared. In today’s edition: Meta ads testing protocol YouTube metrics changes Follow along on The Road to 3…
+- Most consumers aren’t ready to let AI agents shop unsupervised — Customer control, account security and ease of use are influencing the adoption of AI agents that make purchases, book services and access personal information, according to Okta’s 2026 Customer Identity Trends Report. Consumers’ willingness to delegate depen…
+
+Write the blog post now.
+
