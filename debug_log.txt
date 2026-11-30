@@ -5422,3 +5422,48 @@ Known facts:
 
 Write the blog post now.
 
+=== Pipeline run 2026-11-30T19:55:01.539860 UTC ===
+
+MODE: news
+
+SOURCE COLLECTION URL: https://newsapi.org/v2/top-headlines (top-headlines/technology)
+
+SOURCE COLLECTION STATUS: 200
+
+SOURCE COLLECTION BODY: {"status":"ok","totalResults":69,"articles":[{"source":{"id":"mashable","name":"Mashable"},"author":"Brittany Vincent, Tabitha Britt, George Yang","title":"Cyber Monday PlayStation deals are selling out fast: Check stock and shop what's already live - Mashable","description":"A PlayStation Portal bundle? Gone. 'Marvel's Spider-Man 2' for $28? Also gone.","url":"https://mashable.com/tech/cyber-monday-best-playstation-deals-2026","urlToImage":"https://helios-i.mashable.com/imagery/articles/00x4i3cdzkINbbmpkC0o893/hero-image.fill.size_1200x675.v1795938638.jpg","publishedAt":"2026-11-29T20:30:48Z","content":null},{"source":{"id":null,"name":"Kotaku"},"author":"Zack Kotzer","title":"Footage Of EA’s Cancelled Open World Star Wars Game, Project ‘Orca,’ Appears To Leak Online - Kotaku","description":"The three minute video, which appears to be early in development, is reminiscent of the Uncharted games for good reason","url":"https://kotaku.com/footage-of-eas-cancelled-open-world-star-wars-game-project-orca-appears-to-leak-online-2001001688","urlToImage":"https://kotaku.com/app/uploads/2026/11/starwarshansoloshrug-1170x675.jpg","publishedAt":"2026-11-29T18:00:35Z","content":"In 2019, word came out that EA had cancelled an open world Star Wars game, known by the code name ‘Orca.’ It was the second in a trilogy of shelved, single player action games from the publisher, san… [+2083 chars]"},{"source":{"id":null,"name":"Warhammer-community.com"},"author":null,"title":"Sunday Preview – The Legion of the Damned materialise for Kill Team - Warhammer Community","description":"Spectral Space Marines, brutal Nobz, and the terrifying Red Terror go on pre-order next week.","url":"https://www.warhammer-community.com/articles/kj2ljibq/sunday-preview-the-legion-of-the-damned-materialise-for-kill-team","urlToImage":"https://assets.warhammer-community.com/articles/0-2026/november/wc-23-11/sundaypreview-nov29-2-share-anh6ljp4f4.jpg","publishedAt":"2026-11-29T17:59:45Z","content":"© Copyright Games Workshop Limited 2026. GW, Games Workshop, Citadel, White Dwarf, Space Marine, 40K, Warhammer, Warhammer 40,000, the Aquila Double-headed Eagle logo, Warhammer Age of Sigmar, Battle… [+1391 chars]"},{"source":{"id":"cnn","name":"CNN"},"author":"Mike Andronico","title":"I play Nintendo Switch 2 daily. Here are the 31 best Cyber Monday deals to snag for yours - CNN","description":"Our gaming expert has rounded up the Nintendo Switch Cyber Monday deals you should actually shop, from great co
+
+BRIEF: {
+  "mode": "news",
+  "angle": "Cyber Monday PlayStation deals are selling out fast: Check stock and shop what's already live - Mashable",
+  "facts": [
+    "- Cyber Monday PlayStation deals are selling out fast: Check stock and shop what's already live - Mashable \u2014 A PlayStation Portal bundle? Gone. 'Marvel's Spider-Man 2' for $28? Also gone.",
+    "- Footage Of EA\u2019s Cancelled Open World Star Wars Game, Project \u2018Orca,\u2019 Appears To Leak Online - Kotaku \u2014 The three minute video, which appears to be early in development, is reminiscent of the Uncharted games for good reason",
+    "- Sunday Preview \u2013 The Legion of the Damned materialise for Kill Team - Warhammer Community \u2014 Spectral Space Marines, brutal Nobz, and the terrifying Red Terror go on pre-order next week."
+  ],
+  "sources": [
+    {
+      "name": "Mashable",
+      "url": "https://mashable.com/tech/cyber-monday-best-playstation-deals-2026"
+    },
+    {
+      "name": "Kotaku",
+      "url": "https://kotaku.com/footage-of-eas-cancelled-open-world-star-wars-game-project-orca-appears-to-leak-online-2001001688"
+    },
+    {
+      "name": "Warhammer-community.com",
+      "url": "https://www.warhammer-community.com/articles/kj2ljibq/sunday-preview-the-legion-of-the-damned-materialise-for-kill-team"
+    }
+  ]
+}
+
+GENERATION PROMPT (user):
+Mode: news
+Angle/topic: Cyber Monday PlayStation deals are selling out fast: Check stock and shop what's already live - Mashable
+
+Known facts:
+- Cyber Monday PlayStation deals are selling out fast: Check stock and shop what's already live - Mashable — A PlayStation Portal bundle? Gone. 'Marvel's Spider-Man 2' for $28? Also gone.
+- Footage Of EA’s Cancelled Open World Star Wars Game, Project ‘Orca,’ Appears To Leak Online - Kotaku — The three minute video, which appears to be early in development, is reminiscent of the Uncharted games for good reason
+- Sunday Preview – The Legion of the Damned materialise for Kill Team - Warhammer Community — Spectral Space Marines, brutal Nobz, and the terrifying Red Terror go on pre-order next week.
+
+Write the blog post now.
+
