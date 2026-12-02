@@ -5467,3 +5467,48 @@ Known facts:
 
 Write the blog post now.
 
+=== Pipeline run 2026-12-02T03:54:27.397051 UTC ===
+
+MODE: news
+
+SOURCE COLLECTION URL: https://newsapi.org/v2/top-headlines (top-headlines/technology)
+
+SOURCE COLLECTION STATUS: 200
+
+SOURCE COLLECTION BODY: {"status":"ok","totalResults":61,"articles":[{"source":{"id":"cnn","name":"CNN"},"author":"Rick Stella","title":"The best products we’ve tested this year are still on sale for Cyber Monday - CNN","description":"Cyber Monday is the best time to save big on all of our favorite tested products, including KitchenAid stand mixers, Ninja blenders and more.","url":"https://www.cnn.com/cnn-underscored/deals/cyber-monday-tested-deals-2026-11-30","urlToImage":"https://media.cnn.com/api/v1/images/stellar/prod/best-stand-mixers-kitchenaid-5qtartisanal-1-cnnu.jpg?c=16x9&q=w_800,c_fill","publishedAt":"2026-12-01T00:29:00Z","content":"Want more deals? Visit CNN Underscoreds Guide to Cyber Monday for wall-to-wall coverage of the best discounts to be found during the biggest shopping event of the year.\r\nCNN Underscoreds dedicated te… [+8389 chars]"},{"source":{"id":null,"name":"TrueAchievements"},"author":null,"title":"Xbox sale round-up December 1, 2026 - TrueAchievements","description":"New Xbox sales are now live, with big discounts on BioShock, BioShock Infinite, BioShock 2, Dead Cells, Warhammer 40,000: Space Marine II, Aliens: Fireteam Elite, Coffee Talk and more","url":"https://www.trueachievements.com/n64421/xbox-sale-roundup-december-1-2026","urlToImage":"https://www.trueachievements.com/imgs/179367/xbox-sale-round-up.jpg","publishedAt":"2026-12-01T00:19:35Z","content":"New Xbox sales are now live, with big discounts on BioShock, BioShock Infinite, BioShock 2, Dead Cells, Warhammer 40,000: Space Marine II, Aliens: Fireteam Elite, Coffee Talk and more"},{"source":{"id":null,"name":"PCMag.com"},"author":"Brian Westover","title":"Cyber Monday Laptop Deals Are Here: Save Hundreds on Acer, Asus, Dell, HP, Samsung, and More - PCMag","description":"We've got massive price cuts on tons of different laptops for the holiday shopping weekend, including big discounts on top-rated models.","url":"https://www.pcmag.com/news/laptop-deals-acer-asus-dell-hp-samsung-cyber-monday-2026","urlToImage":"https://i.pcmag.com/imagery/articles/07vmHwVouoxchDiwyPZ7tb1-1.fit_lim.size_1200x630.v1796076185.png","publishedAt":"2026-12-01T00:07:34Z","content":null},{"source":{"id":null,"name":"BleepingComputer"},"author":"Lawrence Abrams","title":"New Google Authenticator update locks iOS 27 users out of accounts - BleepingComputer","description":"A new Google Authenticator update released today is causing the app to crash immediately upon launch on iPhones running iOS 27, preventing users from
+
+BRIEF: {
+  "mode": "news",
+  "angle": "The best products we\u2019ve tested this year are still on sale for Cyber Monday - CNN",
+  "facts": [
+    "- The best products we\u2019ve tested this year are still on sale for Cyber Monday - CNN \u2014 Cyber Monday is the best time to save big on all of our favorite tested products, including KitchenAid stand mixers, Ninja blenders and more.",
+    "- Xbox sale round-up December 1, 2026 - TrueAchievements \u2014 New Xbox sales are now live, with big discounts on BioShock, BioShock Infinite, BioShock 2, Dead Cells, Warhammer 40,000: Space Marine II, Aliens: Fireteam Elite, Coffee Talk and more",
+    "- Cyber Monday Laptop Deals Are Here: Save Hundreds on Acer, Asus, Dell, HP, Samsung, and More - PCMag \u2014 We've got massive price cuts on tons of different laptops for the holiday shopping weekend, including big discounts on top-rated models."
+  ],
+  "sources": [
+    {
+      "name": "CNN",
+      "url": "https://www.cnn.com/cnn-underscored/deals/cyber-monday-tested-deals-2026-11-30"
+    },
+    {
+      "name": "TrueAchievements",
+      "url": "https://www.trueachievements.com/n64421/xbox-sale-roundup-december-1-2026"
+    },
+    {
+      "name": "PCMag.com",
+      "url": "https://www.pcmag.com/news/laptop-deals-acer-asus-dell-hp-samsung-cyber-monday-2026"
+    }
+  ]
+}
+
+GENERATION PROMPT (user):
+Mode: news
+Angle/topic: The best products we’ve tested this year are still on sale for Cyber Monday - CNN
+
+Known facts:
+- The best products we’ve tested this year are still on sale for Cyber Monday - CNN — Cyber Monday is the best time to save big on all of our favorite tested products, including KitchenAid stand mixers, Ninja blenders and more.
+- Xbox sale round-up December 1, 2026 - TrueAchievements — New Xbox sales are now live, with big discounts on BioShock, BioShock Infinite, BioShock 2, Dead Cells, Warhammer 40,000: Space Marine II, Aliens: Fireteam Elite, Coffee Talk and more
+- Cyber Monday Laptop Deals Are Here: Save Hundreds on Acer, Asus, Dell, HP, Samsung, and More - PCMag — We've got massive price cuts on tons of different laptops for the holiday shopping weekend, including big discounts on top-rated models.
+
+Write the blog post now.
+
