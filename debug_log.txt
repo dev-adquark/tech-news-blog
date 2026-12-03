@@ -5512,3 +5512,38 @@ Known facts:
 
 Write the blog post now.
 
+=== Pipeline run 2026-12-03T08:37:59.524553 UTC ===
+
+MODE: evergreen
+
+DISCOVERED EVERGREEN TOPIC: cloud cost optimization strategies
+
+SOURCE COLLECTION URL: https://newsapi.org/v2/everything (q='cloud cost optimization strategies')
+
+SOURCE COLLECTION STATUS: 200
+
+SOURCE COLLECTION BODY: {"status":"ok","totalResults":48,"articles":[{"source":{"id":null,"name":"Eleanorwiesler.com"},"author":"robotics","title":"We taught robots to carve marble sculptures","description":"Autonomous toolpathing at Monumental Labs: how our system turns a 3D model and a block of marble into a finished sculpture, with no human in the loop.","url":"https://eleanorwiesler.com/blog/robotic-stone-carving/","urlToImage":"https://eleanorwiesler.com/public/img/blog/autonomous-toolpathing/slide-pass-01.jpg","publishedAt":"2026-11-18T17:03:53Z","content":"We taught KUKA KR240 robots how to carve marble sculptures.\r\nThis month, my team and I at Monumental Labs announced the first end-to-end autonomous CNC stone carving system of its kind. Sebastian Mar… [+7554 chars]"},{"source":{"id":null,"name":"Modelplane.ai"},"author":"Modelplane","title":"An Open Field Guide to Inference Engineering","description":"A field guide to inference concepts, production operations, tooling, and career development for platform engineers.","url":"https://docs.modelplane.ai/guides/inference-guide/","urlToImage":"https://modelplane.ai/api/og?title=An+Open+Field+Guide+to+Inference+Engineering","publishedAt":"2026-11-10T17:55:07Z","content":"Numbers, prices and tool versions are as of October 2026.\r\nThis guide is for platform engineers new to inference. If you need to understand\r\nhow models and GPUs work together and how to run inference… [+57790 chars]"},{"source":{"id":null,"name":"Cisco.com"},"author":"Murtaza Doctor","title":"Dynamic model routing: The new SD-WAN for the AI era","description":"Stop overspending on monolithic LLMs. Learn how dynamic model routing can intelligently steer queries based on performance, cost, and security requirements to help maximize your AI ROI and optimize token efficiency.","url":"https://blogs.cisco.com/networking/dynamic-model-routing-the-new-sd-wan-for-the-ai-era","urlToImage":"https://blogs.cisco.com/gcs/ciscoblogs/1/2026/11/Picture2.png","publishedAt":"2026-11-09T20:00:59Z","content":"The rise of agentic AI is fundamentally transforming enterprise network traffic, creating a scale of complexity that legacy routing strategies weren’t designed to handle.\r\nIn a recent guest column fo… [+8884 chars]"},{"source":{"id":null,"name":"Mongodb.com"},"author":null,"title":"Enforce Data Sovereignty With MongoDB Atlas Resource Policies","description":"Editor’s note: This post is the fourth in a five-part series exploring how MongoDB Atlas Resource Policies help 
+
+BRIEF: {
+  "mode": "evergreen",
+  "angle": "cloud cost optimization strategies",
+  "facts": [
+    "- Introducing the Apache Spark optimization agent for Amazon EMR Serverless and AWS Glue ETL \u2014 The Apache Spark optimization agent for Amazon EMR Serverless and AWS Glue ETL is now generally available. It analyzes completed Spark job runs and returns cost or performance optimization recommendations in minutes, each grounded in the job's own Spark telem\u2026"
+  ],
+  "sources": [
+    {
+      "name": "Amazon.com",
+      "url": "https://aws.amazon.com/blogs/big-data/introducing-the-apache-spark-optimization-agent-for-amazon-emr-serverless-and-aws-glue-etl/"
+    }
+  ]
+}
+
+GENERATION PROMPT (user):
+Mode: evergreen
+Angle/topic: cloud cost optimization strategies
+
+Known facts:
+- Introducing the Apache Spark optimization agent for Amazon EMR Serverless and AWS Glue ETL — The Apache Spark optimization agent for Amazon EMR Serverless and AWS Glue ETL is now generally available. It analyzes completed Spark job runs and returns cost or performance optimization recommendations in minutes, each grounded in the job's own Spark telem…
+
+Write the blog post now.
+
