@@ -5592,3 +5592,38 @@ Known facts:
 
 Write the blog post now.
 
+=== Pipeline run 2026-12-05T16:03:54.519326 UTC ===
+
+MODE: evergreen
+
+DISCOVERED EVERGREEN TOPIC: developer productivity tools
+
+SOURCE COLLECTION URL: https://newsapi.org/v2/everything (q='developer productivity tools')
+
+SOURCE COLLECTION STATUS: 200
+
+SOURCE COLLECTION BODY: {"status":"ok","totalResults":143,"articles":[{"source":{"id":"the-verge","name":"The Verge"},"author":"Tom Warren","title":"25 years later, Xbox is trying to reinvent itself again","description":"Microsoft has spent the past 25 years trying to shake up the game console market. The original Xbox, which launched on November 15th in 2001, took on an industry dominated by Sony and Nintendo. Twenty-five years later, Xbox finds itself in a similar position.…","url":"https://www.theverge.com/tech/1031792/xbox-25-year-milestone-notepad","urlToImage":"https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STK048_XBOX_4_B.jpg?quality=90&strip=all&crop=0%2C10.728364100735%2C100%2C78.54327179853&w=1200","publishedAt":"2026-11-12T16:19:02Z","content":"<ul><li></li><li></li><li></li></ul>\r\nXbox has always been about trying something new, so what does Microsoft do next?\r\nXbox has always been about trying something new, so what does Microsoft do next… [+15332 chars]"},{"source":{"id":"business-insider","name":"Business Insider"},"author":"Ana Altchek","title":"AWS principal engineer says the best engineers are ‘paranoid and lazy’ when it comes to AI","description":"David Yanacek, a senior principal engineer at AWS, says these qualities can make you especially good at overseeing agents.","url":"https://www.businessinsider.com/aws-principal-engineer-says-best-developers-paranoid-lazy-2026-11#article","urlToImage":"https://i.insider.com/6aecebd29270da3cc6668964?width=1200&format=jpeg","publishedAt":"2026-11-08T10:21:01Z","content":"David Yanacek said the best engineers are \"paranoid and lazy.\"AWS\r\n<ul><li>David Yanacek, a senior principal engineer at AWS, said the best engineers are \"paranoid and lazy.\"</li><li>He said paranoia… [+2908 chars]"},{"source":{"id":null,"name":"Cabird.com"},"author":null,"title":"Why aren't we shipping faster now?","description":"AI, activity, and outcomes in software engineering. A talk at UC Irvine, October 2026. Video and slides.","url":"https://cabird.com/talks/shipping-faster/","urlToImage":"https://cabird.com/talks/shipping-faster/title.jpg","publishedAt":"2026-11-11T16:33:28Z","content":"21 minutes, with captions. Also on YouTube.Cha, Badea, Baym, Bird, Butler, Murphy-Hill, Hadley. The Activity-Outcome Gap: Why AI Does Not Solve Software Engineering. In submission, 2026. The 30 inter… [+962 chars]"},{"source":{"id":null,"name":"Eurogamer.net"},"author":"Kaan Serin","title":"Crimson Desert studio is implementing AI \"th
+
+BRIEF: {
+  "mode": "evergreen",
+  "angle": "developer productivity tools",
+  "facts": [
+    "- Crimson Desert studio is implementing AI \"throughout our entire development pipeline,\" and expects DokeV to launch in 2028 \u2014 DokeV and Crimson Desert developer Pearl Abyss is \"integrating AI technologies to enhance development productivity and overall quality.\""
+  ],
+  "sources": [
+    {
+      "name": "Eurogamer.net",
+      "url": "https://www.eurogamer.net/crimson-desert-ai-pipeline-dokev-2028"
+    }
+  ]
+}
+
+GENERATION PROMPT (user):
+Mode: evergreen
+Angle/topic: developer productivity tools
+
+Known facts:
+- Crimson Desert studio is implementing AI "throughout our entire development pipeline," and expects DokeV to launch in 2028 — DokeV and Crimson Desert developer Pearl Abyss is "integrating AI technologies to enhance development productivity and overall quality."
+
+Write the blog post now.
+
