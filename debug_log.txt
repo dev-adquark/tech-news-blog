@@ -5627,3 +5627,48 @@ Known facts:
 
 Write the blog post now.
 
+=== Pipeline run 2026-12-06T16:07:01.267212 UTC ===
+
+MODE: news
+
+SOURCE COLLECTION URL: https://newsapi.org/v2/top-headlines (top-headlines/technology)
+
+SOURCE COLLECTION STATUS: 200
+
+SOURCE COLLECTION BODY: {"status":"ok","totalResults":65,"articles":[{"source":{"id":null,"name":"Digitalfoundry.net"},"author":"William Judd","title":"Grand Theft Auto 6's Biggest Open World Upgrade + What It Means For GTA 6 Online - Digital Foundry","description":"Nice city.","url":"https://www.digitalfoundry.net/features/grand-theft-auto-6s-biggest-open-world-upgrade-plus-what-it-means-for-gta-6-online","urlToImage":"https://images.digitalfoundry.net/bcfcb8ee2f6e5/1280x720.jpg","publishedAt":"2026-12-05T15:00:00Z","content":"Here's Oliver with the full treatise on GTA 6's interiors. This is a very visual one, so we do recommend watching the video if you have the time!\r\nThe Grand Theft Auto series has impressed with its o… [+4625 chars]"},{"source":{"id":null,"name":"Forbes"},"author":"Forbes","title":"How To Break Up Lucia And Jason In ‘GTA 6’ For A Totally Different Game - Forbes","description":null,"url":"https://www.forbes.com/sites/paultassi/2026/12/05/how-to-break-up-lucia-and-jason-in-gta-6-for-a-totally-different-game/","urlToImage":null,"publishedAt":"2026-12-05T14:21:54Z","content":null},{"source":{"id":"the-verge","name":"The Verge"},"author":"David Pierce","title":"BasicClips is a great new app for saving almost anything - The Verge","description":"Plus: Ray Gunn, Cliff Booth, Kagi Mail, and more in this week’s Installer newsletter.","url":"https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer","urlToImage":"https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/installer-154.jpg?quality=90&strip=all&crop=0%2C3.5062362287493%2C100%2C92.987527542501&w=1200","publishedAt":"2026-12-05T13:00:00Z","content":"<ul><li></li><li></li><li></li></ul>\r\nPlus, in this weeks Installer: Two great new movies coming to Netflix, a deep dive into Microsoft design, and more.\r\nPlus, in this weeks Installer: Two great new… [+11764 chars]"},{"source":{"id":"wired","name":"Wired"},"author":"Jeremy White","title":"Dyson’s Leaking CameraJet Toothbrush Is Back, and We Now Know Why It Failed - WIRED","description":"Three months after being taken off shelves, Dyson’s calamitous AI toothbrush returns. The culprit for the delay? A part that only cost cents—but potentially lost the company millions of dollars.","url":"https://www.wired.com/story/dyson-leaking-camerajet-toothbrush-is-back-and-we-now-know-why-it-failed/","urlToImage":"https://media.wired.com/photos/6b12a09f1a5b19482ad6b7b5/191:100/w_1280,c_limit/Pump%20and%20tubes.png","publishedAt":"2026-12-
+
+BRIEF: {
+  "mode": "news",
+  "angle": "Grand Theft Auto 6's Biggest Open World Upgrade + What It Means For GTA 6 Online - Digital Foundry",
+  "facts": [
+    "- Grand Theft Auto 6's Biggest Open World Upgrade + What It Means For GTA 6 Online - Digital Foundry \u2014 Nice city.",
+    "- How To Break Up Lucia And Jason In \u2018GTA 6\u2019 For A Totally Different Game - Forbes",
+    "- BasicClips is a great new app for saving almost anything - The Verge \u2014 Plus: Ray Gunn, Cliff Booth, Kagi Mail, and more in this week\u2019s Installer newsletter."
+  ],
+  "sources": [
+    {
+      "name": "Digitalfoundry.net",
+      "url": "https://www.digitalfoundry.net/features/grand-theft-auto-6s-biggest-open-world-upgrade-plus-what-it-means-for-gta-6-online"
+    },
+    {
+      "name": "Forbes",
+      "url": "https://www.forbes.com/sites/paultassi/2026/12/05/how-to-break-up-lucia-and-jason-in-gta-6-for-a-totally-different-game/"
+    },
+    {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer"
+    }
+  ]
+}
+
+GENERATION PROMPT (user):
+Mode: news
+Angle/topic: Grand Theft Auto 6's Biggest Open World Upgrade + What It Means For GTA 6 Online - Digital Foundry
+
+Known facts:
+- Grand Theft Auto 6's Biggest Open World Upgrade + What It Means For GTA 6 Online - Digital Foundry — Nice city.
+- How To Break Up Lucia And Jason In ‘GTA 6’ For A Totally Different Game - Forbes
+- BasicClips is a great new app for saving almost anything - The Verge — Plus: Ray Gunn, Cliff Booth, Kagi Mail, and more in this week’s Installer newsletter.
+
+Write the blog post now.
+
