@@ -5702,3 +5702,48 @@ Known facts:
 
 Write the blog post now.
 
+=== Pipeline run 2026-12-08T19:16:12.503264 UTC ===
+
+MODE: news
+
+SOURCE COLLECTION URL: https://newsapi.org/v2/top-headlines (top-headlines/technology)
+
+SOURCE COLLECTION STATUS: 200
+
+SOURCE COLLECTION BODY: {"status":"ok","totalResults":68,"articles":[{"source":{"id":null,"name":"9to5Mac"},"author":"Ryan Christoffel","title":"iOS 27.3 adds brand new app icon in RC for unreleased Apple app - 9to5Mac","description":"iOS 27.3's RC debuted today, and Andreas Storm discovered it includes a hidden new app icon for an unreleased 'Soundscapes' app.","url":"https://9to5mac.com/2026/12/07/ios-27-3-adds-brand-new-app-icon-in-rc-for-unreleased-apple-app/","urlToImage":"https://9to5mac.com/wp-content/uploads/sites/6/2026/12/soundscapes-app-icon-ios-27-3.jpg?quality=82&strip=all&resize=1200,628","publishedAt":"2026-12-07T19:38:00Z","content":"iOS 27.3’s RC (release candidate) debuted today, and Andreas Storm discovered it includes a hidden new app icon for an unreleased ‘Soundscapes’ app. Here’s what we know so far.\r\nApple is expected to … [+1161 chars]"},{"source":{"id":null,"name":"New York Post"},"author":"Andrea Palladino","title":"I ‘reverse engineered’ Disney parks — there’s hidden anti-theft tech secretly tracking you - New York Post","description":"Disney’s magic bands are more than just a collectible wristlet – they’re Disney’s access to your personal data and every move around the park.","url":"https://nypost.com/2026/12/07/lifestyle/how-disney-uses-magicbands-and-facial-recognition-to-track-park-guests/","urlToImage":"https://nypost.com/wp-content/uploads/sites/2/2026/12/151328170.jpg?quality=75&strip=all&w=1200","publishedAt":"2026-12-07T19:04:00Z","content":"Mickey has a secret.\r\nDisney fans may not know the theme parks have hidden technology that can track your every move, a civil engineer has said. \r\nTwo sisters who go by the Mouselets (@themouselets o… [+4238 chars]"},{"source":{"id":null,"name":"New York Post"},"author":"Raven Saunt","title":"California plastic surgeon showcases staggering results of 60-year-old’s $150K facelift - New York Post","description":"Her treatment plan included a facelift, neck lift, upper and lower blepharoplasty, laser resurfacing and fat transfer.","url":"https://nypost.com/2026/12/07/lifestyle/california-plastic-surgeon-shows-60-year-old-womans-150k-facelift/","urlToImage":"https://nypost.com/wp-content/uploads/sites/2/2026/12/151325199.jpg?quality=75&strip=all&w=1200","publishedAt":"2026-12-07T18:42:00Z","content":"Is it really possible to turn back the clock?\r\nWell, it seems that it was for 60-year-old Sue from San Francisco, after undergoing a full facial rejuvenation.\r\nSue visited double board-certified plas… [+
+
+BRIEF: {
+  "mode": "news",
+  "angle": "iOS 27.3 adds brand new app icon in RC for unreleased Apple app - 9to5Mac",
+  "facts": [
+    "- iOS 27.3 adds brand new app icon in RC for unreleased Apple app - 9to5Mac \u2014 iOS 27.3's RC debuted today, and Andreas Storm discovered it includes a hidden new app icon for an unreleased 'Soundscapes' app.",
+    "- I \u2018reverse engineered\u2019 Disney parks \u2014 there\u2019s hidden anti-theft tech secretly tracking you - New York Post \u2014 Disney\u2019s magic bands are more than just a collectible wristlet \u2013 they\u2019re Disney\u2019s access to your personal data and every move around the park.",
+    "- California plastic surgeon showcases staggering results of 60-year-old\u2019s $150K facelift - New York Post \u2014 Her treatment plan included a facelift, neck lift, upper and lower blepharoplasty, laser resurfacing and fat transfer."
+  ],
+  "sources": [
+    {
+      "name": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/07/ios-27-3-adds-brand-new-app-icon-in-rc-for-unreleased-apple-app/"
+    },
+    {
+      "name": "New York Post",
+      "url": "https://nypost.com/2026/12/07/lifestyle/how-disney-uses-magicbands-and-facial-recognition-to-track-park-guests/"
+    },
+    {
+      "name": "New York Post",
+      "url": "https://nypost.com/2026/12/07/lifestyle/california-plastic-surgeon-shows-60-year-old-womans-150k-facelift/"
+    }
+  ]
+}
+
+GENERATION PROMPT (user):
+Mode: news
+Angle/topic: iOS 27.3 adds brand new app icon in RC for unreleased Apple app - 9to5Mac
+
+Known facts:
+- iOS 27.3 adds brand new app icon in RC for unreleased Apple app - 9to5Mac — iOS 27.3's RC debuted today, and Andreas Storm discovered it includes a hidden new app icon for an unreleased 'Soundscapes' app.
+- I ‘reverse engineered’ Disney parks — there’s hidden anti-theft tech secretly tracking you - New York Post — Disney’s magic bands are more than just a collectible wristlet – they’re Disney’s access to your personal data and every move around the park.
+- California plastic surgeon showcases staggering results of 60-year-old’s $150K facelift - New York Post — Her treatment plan included a facelift, neck lift, upper and lower blepharoplasty, laser resurfacing and fat transfer.
+
+Write the blog post now.
+
