@@ -5747,3 +5747,38 @@ Known facts:
 
 Write the blog post now.
 
+=== Pipeline run 2026-12-09T21:59:13.482522 UTC ===
+
+MODE: evergreen
+
+DISCOVERED EVERGREEN TOPIC: API security best practices
+
+SOURCE COLLECTION URL: https://newsapi.org/v2/everything (q='API security best practices')
+
+SOURCE COLLECTION STATUS: 200
+
+SOURCE COLLECTION BODY: {"status":"ok","totalResults":160,"articles":[{"source":{"id":null,"name":"Tom's Hardware UK"},"author":"editors@tomshardware.com (Bruno Ferreira) , Bruno Ferreira","title":"All net-connected vehicles from two major automakers allowed hackers to remotely unlock doors and start the engine","description":"Any net-connected vehicle from two automakers could be remotely opened and started — now-patched failures with API backend security showcase a lack of 101-level best practices","url":"https://www.tomshardware.com/tech-industry/cyber-security/all-net-connected-vehicles-from-two-major-automakers-allowed-hackers-to-remotely-unlock-doors-and-start-the-engine-now-patched-hard-coded-credentials-and-bypassed-mfa-security-showcase-a-lack-of-101-level-best-practices","urlToImage":"https://cdn.mos.cms.futurecdn.net/upqeugEFFHioBpGYEJwHye-2048-80.jpg","publishedAt":"2026-11-10T10:50:00Z","content":"Before proceeding further, we'd like to advise our dear reader to sit down and perhaps grab a helmet, for this post will elicit quite a few face-palms and forehead-slaps. Two security researchers joi… [+4599 chars]"},{"source":{"id":null,"name":"Chrome.com"},"author":null,"title":"Modern Web Guidance 1.0: The web platform expertise your coding agent is missing","description":"Modern Web Guidance 1.0 brings expert-vetted web platform skills, browser compatibility data, and codebase modernization to your AI coding agents.","url":"https://developer.chrome.com/blog/modern-web-guidance-v1","urlToImage":"https://developer.chrome.com/static/blog/modern-web-guidance-v1/image/thumbnail.png","publishedAt":"2026-11-11T23:22:29Z","content":"Published: November 10, 2026\r\nIn this new era of agentic web development, developers expect their coding agents to be experts at building for the web. And while the latest frontier coding models are … [+14693 chars]"},{"source":{"id":"fox-news","name":"Fox News"},"author":null,"title":"New AI malware ranks victims by how much they're worth","description":"VOLTA-AUTODOXER malware uses AI to analyze stolen data and rank victims by potential value, helping criminals target the most profitable accounts.","url":"https://www.foxnews.com/tech/new-ai-malware-ranks-victims-how-much-theyre-worth","urlToImage":"https://static.foxnews.com/foxnews.com/content/uploads/2026/07/person-typing-on-computer-1.jpg","publishedAt":"2026-11-09T19:30:21Z","content":"You probably know that hackers want your passwords, credit card information and other personal details. But
+
+BRIEF: {
+  "mode": "evergreen",
+  "angle": "API security best practices",
+  "facts": [
+    "- All net-connected vehicles from two major automakers allowed hackers to remotely unlock doors and start the engine \u2014 Any net-connected vehicle from two automakers could be remotely opened and started \u2014 now-patched failures with API backend security showcase a lack of 101-level best practices"
+  ],
+  "sources": [
+    {
+      "name": "Tom's Hardware UK",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/all-net-connected-vehicles-from-two-major-automakers-allowed-hackers-to-remotely-unlock-doors-and-start-the-engine-now-patched-hard-coded-credentials-and-bypassed-mfa-security-showcase-a-lack-of-101-level-best-practices"
+    }
+  ]
+}
+
+GENERATION PROMPT (user):
+Mode: evergreen
+Angle/topic: API security best practices
+
+Known facts:
+- All net-connected vehicles from two major automakers allowed hackers to remotely unlock doors and start the engine — Any net-connected vehicle from two automakers could be remotely opened and started — now-patched failures with API backend security showcase a lack of 101-level best practices
+
+Write the blog post now.
+
