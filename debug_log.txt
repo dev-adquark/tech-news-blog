@@ -5782,3 +5782,48 @@ Known facts:
 
 Write the blog post now.
 
+=== Pipeline run 2026-12-10T23:43:39.239610 UTC ===
+
+MODE: news
+
+SOURCE COLLECTION URL: https://newsapi.org/v2/top-headlines (top-headlines/technology)
+
+SOURCE COLLECTION STATUS: 200
+
+SOURCE COLLECTION BODY: {"status":"ok","totalResults":70,"articles":[{"source":{"id":"nbc-news","name":"NBC News"},"author":"Angela Yang","title":"Epic Games is going all in on AI, whether ‘Fortnite’ players like it or not - NBC News","description":"“Fortnite” has become the latest flashpoint in gamers’ fight over generative AI, with Epic Games executives doubling down on the technology even as players revolt against its use in game development.","url":"https://www.nbcnews.com/pop-culture/pop-culture-news/fortnite-epic-games-ai-backlash-ceo-tim-sweeney-rcna611377","urlToImage":"https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261208-fortnite-sweeney-sjr-1600-adc72d.jpg","publishedAt":"2026-12-09T22:38:39Z","content":"Fortnite has become the latest flashpoint in gamers fight over generative AI, with Epic Games executives doubling down on the technology even as players revolt against its use in game development.\r\nS… [+4855 chars]"},{"source":{"id":null,"name":"Kotaku"},"author":"Ash Parrish","title":"Beloved Indie Dev Makes Deal With The Video Game Devil To Keep The Lights On - Kotaku","description":"There are worse things than bringing your characters to Fortnite as a means of staying alive","url":"https://kotaku.com/beloved-indie-dev-makes-deal-with-the-video-game-devil-to-keep-the-lights-on-2001006693","urlToImage":"https://kotaku.com/app/uploads/2026/12/pinkyfortnite.jpg","publishedAt":"2026-12-09T20:30:56Z","content":"Kaizen Game Works, makers of 2020’s Paradise Killer and last year’s Promise Mascot Agency, has announced that Pinky, the foul-mouthed but adorable severed pinky finger from the latter game will be fe… [+3143 chars]"},{"source":{"id":null,"name":"Kotaku"},"author":"Zack Zwiezen","title":"Sources: Grand Theft Auto 6′ s Multiplayer Mode Might Not Arrive Until Summer 2027 Or Later - Kotaku","description":"The next version of GTA Online is still being developed and isn't ready to launch soon, according to multiple sources","url":"https://kotaku.com/sources-grand-theft-auto-6s-multiplayer-mode-might-not-arrive-until-summer-2027-or-later-2001006683","urlToImage":"https://kotaku.com/app/uploads/2026/01/gta6-1200x675.jpg","publishedAt":"2026-12-09T19:30:55Z","content":"When Grand Theft Auto 6 launched last month, it did so as a single-player open-world game. And unlike GTA Online, which launched shortly after GTA V, and Red Dead Online, which launched not long afte… [+3544 chars]"},{"source":{"id":null,"name":"Vgch
+
+BRIEF: {
+  "mode": "news",
+  "angle": "Epic Games is going all in on AI, whether \u2018Fortnite\u2019 players like it or not - NBC News",
+  "facts": [
+    "- Epic Games is going all in on AI, whether \u2018Fortnite\u2019 players like it or not - NBC News \u2014 \u201cFortnite\u201d has become the latest flashpoint in gamers\u2019 fight over generative AI, with Epic Games executives doubling down on the technology even as players revolt against its use in game development.",
+    "- Beloved Indie Dev Makes Deal With The Video Game Devil To Keep The Lights On - Kotaku \u2014 There are worse things than bringing your characters to Fortnite as a means of staying alive",
+    "- Sources: Grand Theft Auto 6\u2032 s Multiplayer Mode Might Not Arrive Until Summer 2027 Or Later - Kotaku \u2014 The next version of GTA Online is still being developed and isn't ready to launch soon, according to multiple sources"
+  ],
+  "sources": [
+    {
+      "name": "NBC News",
+      "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/fortnite-epic-games-ai-backlash-ceo-tim-sweeney-rcna611377"
+    },
+    {
+      "name": "Kotaku",
+      "url": "https://kotaku.com/beloved-indie-dev-makes-deal-with-the-video-game-devil-to-keep-the-lights-on-2001006693"
+    },
+    {
+      "name": "Kotaku",
+      "url": "https://kotaku.com/sources-grand-theft-auto-6s-multiplayer-mode-might-not-arrive-until-summer-2027-or-later-2001006683"
+    }
+  ]
+}
+
+GENERATION PROMPT (user):
+Mode: news
+Angle/topic: Epic Games is going all in on AI, whether ‘Fortnite’ players like it or not - NBC News
+
+Known facts:
+- Epic Games is going all in on AI, whether ‘Fortnite’ players like it or not - NBC News — “Fortnite” has become the latest flashpoint in gamers’ fight over generative AI, with Epic Games executives doubling down on the technology even as players revolt against its use in game development.
+- Beloved Indie Dev Makes Deal With The Video Game Devil To Keep The Lights On - Kotaku — There are worse things than bringing your characters to Fortnite as a means of staying alive
+- Sources: Grand Theft Auto 6′ s Multiplayer Mode Might Not Arrive Until Summer 2027 Or Later - Kotaku — The next version of GTA Online is still being developed and isn't ready to launch soon, according to multiple sources
+
+Write the blog post now.
+
