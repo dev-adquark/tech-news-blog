@@ -5872,3 +5872,48 @@ Known facts:
 
 Write the blog post now.
 
+=== Pipeline run 2026-12-12T22:53:31.166217 UTC ===
+
+MODE: news
+
+SOURCE COLLECTION URL: https://newsapi.org/v2/top-headlines (top-headlines/technology)
+
+SOURCE COLLECTION STATUS: 200
+
+SOURCE COLLECTION BODY: {"status":"ok","totalResults":36,"articles":[{"source":{"id":null,"name":"Lifehacker.com"},"author":"Ritoban Mukherjee","title":"If You Visited Any of These Popular Websites Last Month, Your iPhone Might've Been Hacked - Lifehacker","description":"A poisoned web-testing tool pushed zero-click iPhone exploits through 178 major websites.","url":"https://lifehacker.com/tech/these-popular-websites-may-have-infected-your-iphone","urlToImage":"https://lifehacker.com/imagery/articles/01M9K37YFHS7YDB3PHNR9P8Q8Z/hero-image.fill.size_1200x675.jpg","publishedAt":"2026-12-11T19:00:00Z","content":null},{"source":{"id":null,"name":"Gameinformer.com"},"author":"Wesley LeBlanc","title":"House House Co-Founder Says To Cancel Game Pass Subscription, Boycott Xbox During Big Walk Acceptance Speech - Game Informer","description":"House House has spoken out publicly against Xbox in accordance with the Palestinian-led BDS boycott against Microsoft. - Game Informer","url":"https://gameinformer.com/the-game-awards-2026/2026/12/11/house-house-co-founder-says-to-cancel-game-pass-subscription","urlToImage":"https://static.gameinformer.com/sites/default/files/styles/og_image/public/2026/08/03/5a21c5d0/20260717005234_1.jpg.webp","publishedAt":"2026-12-11T18:20:00Z","content":"During last night's Game Awards show, Big Walk won the \"Games for Impact\" award, and developer House House's co-founder Jake Strasser accepted it on stage, urging viewers to boycott Xbox during his a… [+4103 chars]"},{"source":{"id":"the-verge","name":"The Verge"},"author":"Tom Warren","title":"This is Microsoft’s new Windows 11 wallpaper - The Verge","description":"Microsoft is launching new backgrounds inspired by the original Windows 11 ‘Bloom.’","url":"https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper","urlToImage":"https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/windows11prowallpaper.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200","publishedAt":"2026-12-11T18:10:38Z","content":"<ul><li></li><li></li><li></li></ul>\r\nMicrosoft is launching new backgrounds inspired by the original Windows 11 Bloom.\r\nMicrosoft is launching new backgrounds inspired by the original Windows 11 Blo… [+2220 chars]"},{"source":{"id":"mashable","name":"Mashable"},"author":"Amanda Yeo","title":"The Game Awards 2026 big announcements: 'The Witcher IV' date, new 'BioShock,' and remakes galore - Mashable","description":"'GTA 6' swept the awards with eight trophi
+
+BRIEF: {
+  "mode": "news",
+  "angle": "If You Visited Any of These Popular Websites Last Month, Your iPhone Might've Been Hacked - Lifehacker",
+  "facts": [
+    "- If You Visited Any of These Popular Websites Last Month, Your iPhone Might've Been Hacked - Lifehacker \u2014 A poisoned web-testing tool pushed zero-click iPhone exploits through 178 major websites.",
+    "- House House Co-Founder Says To Cancel Game Pass Subscription, Boycott Xbox During Big Walk Acceptance Speech - Game Informer \u2014 House House has spoken out publicly against Xbox in accordance with the Palestinian-led BDS boycott against Microsoft. - Game Informer",
+    "- This is Microsoft\u2019s new Windows 11 wallpaper - The Verge \u2014 Microsoft is launching new backgrounds inspired by the original Windows 11 \u2018Bloom.\u2019"
+  ],
+  "sources": [
+    {
+      "name": "Lifehacker.com",
+      "url": "https://lifehacker.com/tech/these-popular-websites-may-have-infected-your-iphone"
+    },
+    {
+      "name": "Gameinformer.com",
+      "url": "https://gameinformer.com/the-game-awards-2026/2026/12/11/house-house-co-founder-says-to-cancel-game-pass-subscription"
+    },
+    {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper"
+    }
+  ]
+}
+
+GENERATION PROMPT (user):
+Mode: news
+Angle/topic: If You Visited Any of These Popular Websites Last Month, Your iPhone Might've Been Hacked - Lifehacker
+
+Known facts:
+- If You Visited Any of These Popular Websites Last Month, Your iPhone Might've Been Hacked - Lifehacker — A poisoned web-testing tool pushed zero-click iPhone exploits through 178 major websites.
+- House House Co-Founder Says To Cancel Game Pass Subscription, Boycott Xbox During Big Walk Acceptance Speech - Game Informer — House House has spoken out publicly against Xbox in accordance with the Palestinian-led BDS boycott against Microsoft. - Game Informer
+- This is Microsoft’s new Windows 11 wallpaper - The Verge — Microsoft is launching new backgrounds inspired by the original Windows 11 ‘Bloom.’
+
+Write the blog post now.
+
