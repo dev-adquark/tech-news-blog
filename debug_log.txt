@@ -5827,3 +5827,48 @@ Known facts:
 
 Write the blog post now.
 
+=== Pipeline run 2026-12-12T00:07:12.177725 UTC ===
+
+MODE: news
+
+SOURCE COLLECTION URL: https://newsapi.org/v2/top-headlines (top-headlines/technology)
+
+SOURCE COLLECTION STATUS: 200
+
+SOURCE COLLECTION BODY: {"status":"ok","totalResults":68,"articles":[{"source":{"id":null,"name":"Variety"},"author":"Clayton Davis","title":"The Game Awards 2026: Full Winners List (Updating Live) - Variety","description":"Record-breaking 'Grand Theft Auto VI' leads The Game Awards 2026 with nine nominations. Updating the winners live.","url":"https://variety.com/2026/gaming/awards/game-awards-2026-winners-list-1236968937/","urlToImage":"https://variety.com/wp-content/uploads/2026/12/split-image-1000-8-1-1.jpg?w=1000&h=563&crop=1","publishedAt":"2026-12-10T23:30:00Z","content":"The 2026 Game Awards are underway in Los Angeles, with Rockstar Games’ “Grand Theft Auto VI” leading the field with nine nominations. The game has already made history, generating a reported $3.79 bi… [+10448 chars]"},{"source":{"id":null,"name":"Gameinformer.com"},"author":"Wesley LeBlanc","title":"BioShock: Legacy Collection Shadowdrops For Free For Existing Owners, Features New Collectibles, 60 FPS On Switch 2, And More - Game Informer","description":"The Legacy Editions of each game also include various quality of life improvements. - Game Informer","url":"https://gameinformer.com/2026/12/10/bioshock-legacy-collection-shadowdrops-for-free-for-existing-owners-features-new","urlToImage":"https://static.gameinformer.com/sites/default/files/styles/og_image/public/2026/12/10/321b483b/bioshock.jpg.webp","publishedAt":"2026-12-10T22:00:53Z","content":"BioShock: Legacy Collection brings players back to Rapture and Columbia with new collectibles, 60 FPS and higher resolution on Switch 2, plenty of quality-of-life improvements, new weapon skins, and … [+3859 chars]"},{"source":{"id":null,"name":"GTPlanet"},"author":"Jordan Greer","title":"Gran Turismo 7 Update 1.73 Now Available: Full Spec IV Part 2 Patch Notes - GTPlanet","description":"Gran Turismo 7 update 1...","url":"https://www.gtplanet.net/gran-turismo-7-update-1-73-now-available-full-spec-iv-part-2-patch-notes-20261210/","urlToImage":"https://www.gtplanet.net/wp-content/uploads/2026/12/gt7-spec-4-part-2-update-173.jpg","publishedAt":"2026-12-10T20:53:08Z","content":"Eight weeks to the day after Part 1 brought us Sportsland Sugo and the Car Concierge, the second half of Gran Turismo 7’s Spec IV update is here. Update 1.73 is available now on PlayStation 5 and Pla… [+12915 chars]"},{"source":{"id":"bloomberg","name":"Bloomberg"},"author":"Natasha Mascarenhas, Mark Gurman","title":"Popular AI Agent Instinct Expands from iMessage to Android and Own App - Bl
+
+BRIEF: {
+  "mode": "news",
+  "angle": "The Game Awards 2026: Full Winners List (Updating Live) - Variety",
+  "facts": [
+    "- The Game Awards 2026: Full Winners List (Updating Live) - Variety \u2014 Record-breaking 'Grand Theft Auto VI' leads The Game Awards 2026 with nine nominations. Updating the winners live.",
+    "- BioShock: Legacy Collection Shadowdrops For Free For Existing Owners, Features New Collectibles, 60 FPS On Switch 2, And More - Game Informer \u2014 The Legacy Editions of each game also include various quality of life improvements. - Game Informer",
+    "- Gran Turismo 7 Update 1.73 Now Available: Full Spec IV Part 2 Patch Notes - GTPlanet \u2014 Gran Turismo 7 update 1..."
+  ],
+  "sources": [
+    {
+      "name": "Variety",
+      "url": "https://variety.com/2026/gaming/awards/game-awards-2026-winners-list-1236968937/"
+    },
+    {
+      "name": "Gameinformer.com",
+      "url": "https://gameinformer.com/2026/12/10/bioshock-legacy-collection-shadowdrops-for-free-for-existing-owners-features-new"
+    },
+    {
+      "name": "GTPlanet",
+      "url": "https://www.gtplanet.net/gran-turismo-7-update-1-73-now-available-full-spec-iv-part-2-patch-notes-20261210/"
+    }
+  ]
+}
+
+GENERATION PROMPT (user):
+Mode: news
+Angle/topic: The Game Awards 2026: Full Winners List (Updating Live) - Variety
+
+Known facts:
+- The Game Awards 2026: Full Winners List (Updating Live) - Variety — Record-breaking 'Grand Theft Auto VI' leads The Game Awards 2026 with nine nominations. Updating the winners live.
+- BioShock: Legacy Collection Shadowdrops For Free For Existing Owners, Features New Collectibles, 60 FPS On Switch 2, And More - Game Informer — The Legacy Editions of each game also include various quality of life improvements. - Game Informer
+- Gran Turismo 7 Update 1.73 Now Available: Full Spec IV Part 2 Patch Notes - GTPlanet — Gran Turismo 7 update 1...
+
+Write the blog post now.
+
