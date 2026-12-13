@@ -5917,3 +5917,50 @@ Known facts:
 
 Write the blog post now.
 
+=== Pipeline run 2026-12-13T22:31:57.450747 UTC ===
+
+MODE: evergreen
+
+DISCOVERED EVERGREEN TOPIC: quantum computing readiness for businesses
+
+SOURCE COLLECTION URL: https://newsapi.org/v2/everything (q='quantum computing readiness for businesses')
+
+SOURCE COLLECTION STATUS: 200
+
+SOURCE COLLECTION BODY: {"status":"ok","totalResults":15,"articles":[{"source":{"id":"techradar","name":"TechRadar"},"author":"Dr Megan Anderson","title":"The quantum computing race is becoming a deployment race","description":"Organizations are now focusing on viable quantum solutions, shifting the conversation from theoretical potential towards practical application.","url":"https://www.techradar.com/pro/the-quantum-computing-race-is-becoming-a-deployment-race","urlToImage":"https://cdn.mos.cms.futurecdn.net/d4oN2QTeNf8QYJDmjZnAKE-1920-80.jpg","publishedAt":"2026-11-18T15:04:25Z","content":"For the past decade, success in quantum computing has been measured through research breakthroughs, investment, and technical milestones. This is beginning to change. Across industries, organizations… [+8406 chars]"},{"source":{"id":"techradar","name":"TechRadar"},"author":"Matthew Albans","title":"Preparing for a post-quantum future","description":"Acting now will help protect against potentially huge security risks further down the line.","url":"https://www.techradar.com/pro/preparing-for-a-post-quantum-future","urlToImage":"https://cdn.mos.cms.futurecdn.net/d4oN2QTeNf8QYJDmjZnAKE-1920-80.jpg","publishedAt":"2026-11-18T10:18:48Z","content":"Quantum computing is one of the most significant technological leaps in human history. Although it has the potential to revolutionize drug discovery, climate modelling, and material science, there al… [+8155 chars]"},{"source":{"id":null,"name":"Americanthinker.com"},"author":null,"title":"Is America Ready For CyberWar?","description":"Photo Credit:\n \n Defense Visual Information Distribution ServiceBy Julio RiveraThe Trump administration has an opportunity to make American technological leadership and cybersecurity resilience central components of its national-security agenda.","url":"https://www.americanthinker.com/articles/2026/12/is-america-ready-for-cyberwar/","urlToImage":"https://images.americanthinker.com/0c/0c7abtclrxhsxqbs0vvg_1200.jpg","publishedAt":"2026-12-06T05:00:00Z","content":"America has spent decades connecting its economy, military, and critical infrastructure to an increasingly sophisticated digital nervous system. Now comes the uncomfortable part: That nervous system … [+7061 chars]"},{"source":{"id":"next-big-future","name":"Next Big Future"},"author":"cybernewswire","title":"AppViewX Strengthens Leadership Team Following Year of Growth and Product Expansion","description":"New York, USA, 7th December 2026, CyberNewswire","url":"
+
+BRIEF: {
+  "mode": "evergreen",
+  "angle": "quantum computing readiness for businesses",
+  "facts": [
+    "- The quantum computing race is becoming a deployment race \u2014 Organizations are now focusing on viable quantum solutions, shifting the conversation from theoretical potential towards practical application.",
+    "- Preparing for a post-quantum future \u2014 Acting now will help protect against potentially huge security risks further down the line.",
+    "- US encryption warning puts India\u2019s post-quantum readiness under spotlight \u2014 Experts say a complex, interconnected infrastructure across India\u2019s financial ecosystem makes the transition particularly complex for the country"
+  ],
+  "sources": [
+    {
+      "name": "TechRadar",
+      "url": "https://www.techradar.com/pro/the-quantum-computing-race-is-becoming-a-deployment-race"
+    },
+    {
+      "name": "TechRadar",
+      "url": "https://www.techradar.com/pro/preparing-for-a-post-quantum-future"
+    },
+    {
+      "name": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/news/us-encryption-warning-puts-indias-post-quantum-readiness-under-spotlight/article71773695.ece"
+    }
+  ]
+}
+
+GENERATION PROMPT (user):
+Mode: evergreen
+Angle/topic: quantum computing readiness for businesses
+
+Known facts:
+- The quantum computing race is becoming a deployment race — Organizations are now focusing on viable quantum solutions, shifting the conversation from theoretical potential towards practical application.
+- Preparing for a post-quantum future — Acting now will help protect against potentially huge security risks further down the line.
+- US encryption warning puts India’s post-quantum readiness under spotlight — Experts say a complex, interconnected infrastructure across India’s financial ecosystem makes the transition particularly complex for the country
+
+Write the blog post now.
+
