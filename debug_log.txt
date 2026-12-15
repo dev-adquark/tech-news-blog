@@ -5964,3 +5964,33 @@ Known facts:
 
 Write the blog post now.
 
+=== Pipeline run 2026-12-15T03:08:15.349682 UTC ===
+
+MODE: evergreen
+
+DISCOVERED EVERGREEN TOPIC: low-code and no-code platforms
+
+SOURCE COLLECTION URL: https://newsapi.org/v2/everything (q='low-code and no-code platforms')
+
+SOURCE COLLECTION STATUS: 200
+
+SOURCE COLLECTION BODY: {"status":"ok","totalResults":349,"articles":[{"source":{"id":null,"name":"Lsrx.net"},"author":null,"title":"The Uberization of Software","description":"When Uber arrived, total rides exploded while taxi medallion owners and drivers got crushed. AI software factories are running the same economics on software engineering.","url":"https://lsrx.net/blog/the-uberization-of-software","urlToImage":"https://lsrx.net/blog/the-uberization-of-software/opengraph-image/the-uberization-of-software","publishedAt":"2026-12-02T20:32:14Z","content":"In 1937, New York City passed the Haas Act to stop cutthroat Depression-era competition from choking Midtown traffic. The law froze the supply of legal street-hail taxis by issuing small metal plates… [+24313 chars]"},{"source":{"id":null,"name":"Linebender.org"},"author":null,"title":"Advice for the next 100 Rust GUIs","description":"Advice for the next 100 Rust GUIs","url":"https://linebender.org/blog/next-100-guis/","urlToImage":null,"publishedAt":"2026-11-21T21:17:53Z","content":"Raph Levien, November 21, 2026\r\nThis is a followup to Advice for the next dozen Rust GUIs, published 4.5 years ago.\r\nThe world is different in many ways, but some of the advice there is still valid.\r… [+14287 chars]"},{"source":{"id":null,"name":"Github.com"},"author":null,"title":"Show HN: Sutra-OS – A self-hosted ontology platform","description":"Scarce Units, Typed, Related, Actionable.  An open-source, self-hosted ontology platform. - 0nelight/sutra-os","url":"https://github.com/0nelight/sutra-os","urlToImage":"https://opengraph.githubassets.com/33b293f7ff2da2f93ee6a80304b5488d6eb2990b1c4433ebc22c275f3fd61585/0nelight/sutra-os","publishedAt":"2026-11-16T23:25:41Z","content":"Scarce Units, Typed, Related, Actionable.\r\nAn open-source, self-hosted ontology platform.Your data becomes one model you own: typed, linked, changed only through\r\n rules the server enforces, and ever… [+21457 chars]"},{"source":{"id":null,"name":"24a11y.com"},"author":"Robin Whittleton","title":"Forced Colour Testing","description":"Learn how to test forced colors mode on Windows and browsers. Robin Whittleton explains manual and automated accessibility testing.","url":"https://www.24a11y.com/2026/forced-colour-testing/","urlToImage":"https://www.24a11y.com/wp-content/uploads/24a11y-Masthead.png","publishedAt":"2026-12-03T08:50:22Z","content":"SHARE with hashtag #24A11y\r\nRead by the author, Robin Whittleton\r\nTo get us all on the same page, forced colors mode i
+
+No relevant/sourced articles available — proceeding with brief containing no sourced facts.
+
+BRIEF: {
+  "mode": "evergreen",
+  "angle": "low-code and no-code platforms",
+  "facts": [],
+  "sources": []
+}
+
+GENERATION PROMPT (user):
+Mode: evergreen
+Angle/topic: low-code and no-code platforms
+
+Known facts:
+(no specific sourced facts available)
+
+Write the blog post now.
+
