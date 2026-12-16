@@ -5994,3 +5994,48 @@ Known facts:
 
 Write the blog post now.
 
+=== Pipeline run 2026-12-16T02:46:01.938869 UTC ===
+
+MODE: news
+
+SOURCE COLLECTION URL: https://newsapi.org/v2/top-headlines (top-headlines/technology)
+
+SOURCE COLLECTION STATUS: 200
+
+SOURCE COLLECTION BODY: {"status":"ok","totalResults":62,"articles":[{"source":{"id":null,"name":"Nintendo Life"},"author":"Liam Doolan","title":"Nintendo Expands Switch Online's SNES Library With Three More Titles - Nintendo Life","description":"December game updates have arrived","url":"https://www.nintendolife.com/news/2026/12/nintendo-expands-switch-onlines-snes-library-with-three-more-titles","urlToImage":"https://images.nintendolife.com/403982406ba9d/1280x720.jpg","publishedAt":"2026-12-15T01:15:00Z","content":"Nintendo has this week released a new update for the Switch Online 'Nintendo Classics' service, adding three more titles to the Super Nintendo library.\r\nThe titles now live for Switch Online members … [+2533 chars]"},{"source":{"id":"ign","name":"IGN"},"author":"Cade Onder","title":"Epic Games Exec Says AI Could Make a Game Like GTA 6 In Just a Few Months, Upsetting the Internet in the Process - IGN","description":"Epic Games COO Daniel Vogel believes AI could make something comparable to GTA 6 in a matter of months.","url":"https://www.ign.com/articles/epic-games-coo-says-making-a-game-like-gta-6-is-not-out-of-reach-for-ai","urlToImage":"https://assets-prd.ignimgs.com/2026/11/23/gta-6-secret-blogroll-1795445757736.jpg?width=1280&format=jpg&auto=webp&quality=80","publishedAt":"2026-12-15T00:17:05Z","content":"Epic Games COO Daniel Vogel believes AI could make something comparable to GTA 6 in a matter of months.\r\nOver on X, Vogel responded to a tweet from someone contemplating about how GTA 6 took about a … [+4220 chars]"},{"source":{"id":null,"name":"Techpowerup.com"},"author":null,"title":"Microsoft Rebuilds the Xbox PC App in Rust, Cuts Startup Time to 1.7 Seconds - TechPowerUp","description":"It looks like Microsoft is hard at work trying to improve its Xbox app, and it has just posted some promising results. According to CEO Asha Sharma's X post, a small team rewrote the Xbox app in Rust, and it now boots in under two seconds while using 70% less…","url":"https://www.techpowerup.com/355813/microsoft-rebuilds-the-xbox-pc-app-in-rust-cuts-startup-time-to-1-7-seconds","urlToImage":"https://www.techpowerup.com/img/rR4Ii3UgD2WJ29PQ.jpg","publishedAt":"2026-12-14T23:06:01Z","content":"It looks like Microsoft is hard at work trying to improve its Xbox app, and it has just posted some promising results. According to CEO Asha Sharma's X post, a small team rewrote the Xbox app in Rust… [+1371 chars]"},{"source":{"id":null,"name":"404media.co"},"author":"Joseph Cox","ti
+
+BRIEF: {
+  "mode": "news",
+  "angle": "Nintendo Expands Switch Online's SNES Library With Three More Titles - Nintendo Life",
+  "facts": [
+    "- Nintendo Expands Switch Online's SNES Library With Three More Titles - Nintendo Life \u2014 December game updates have arrived",
+    "- Epic Games Exec Says AI Could Make a Game Like GTA 6 In Just a Few Months, Upsetting the Internet in the Process - IGN \u2014 Epic Games COO Daniel Vogel believes AI could make something comparable to GTA 6 in a matter of months.",
+    "- Microsoft Rebuilds the Xbox PC App in Rust, Cuts Startup Time to 1.7 Seconds - TechPowerUp \u2014 It looks like Microsoft is hard at work trying to improve its Xbox app, and it has just posted some promising results. According to CEO Asha Sharma's X post, a small team rewrote the Xbox app in Rust, and it now boots in under two seconds while using 70% less\u2026"
+  ],
+  "sources": [
+    {
+      "name": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/nintendo-expands-switch-onlines-snes-library-with-three-more-titles"
+    },
+    {
+      "name": "IGN",
+      "url": "https://www.ign.com/articles/epic-games-coo-says-making-a-game-like-gta-6-is-not-out-of-reach-for-ai"
+    },
+    {
+      "name": "Techpowerup.com",
+      "url": "https://www.techpowerup.com/355813/microsoft-rebuilds-the-xbox-pc-app-in-rust-cuts-startup-time-to-1-7-seconds"
+    }
+  ]
+}
+
+GENERATION PROMPT (user):
+Mode: news
+Angle/topic: Nintendo Expands Switch Online's SNES Library With Three More Titles - Nintendo Life
+
+Known facts:
+- Nintendo Expands Switch Online's SNES Library With Three More Titles - Nintendo Life — December game updates have arrived
+- Epic Games Exec Says AI Could Make a Game Like GTA 6 In Just a Few Months, Upsetting the Internet in the Process - IGN — Epic Games COO Daniel Vogel believes AI could make something comparable to GTA 6 in a matter of months.
+- Microsoft Rebuilds the Xbox PC App in Rust, Cuts Startup Time to 1.7 Seconds - TechPowerUp — It looks like Microsoft is hard at work trying to improve its Xbox app, and it has just posted some promising results. According to CEO Asha Sharma's X post, a small team rewrote the Xbox app in Rust, and it now boots in under two seconds while using 70% less…
+
+Write the blog post now.
+
