@@ -6039,3 +6039,48 @@ Known facts:
 
 Write the blog post now.
 
+=== Pipeline run 2026-12-16T17:45:16.946447 UTC ===
+
+MODE: news
+
+SOURCE COLLECTION URL: https://newsapi.org/v2/top-headlines (top-headlines/technology)
+
+SOURCE COLLECTION STATUS: 200
+
+SOURCE COLLECTION BODY: {"status":"ok","totalResults":67,"articles":[{"source":{"id":null,"name":"Elderscrollsonline.com"},"author":null,"title":"ESO Director's 2026 End-of-Year Letter - elderscrollsonline.com","description":null,"url":"https://www.elderscrollsonline.com/en-us/agegate","urlToImage":null,"publishedAt":"2026-12-15T15:09:36Z","content":null},{"source":{"id":null,"name":"Warhammer-community.com"},"author":null,"title":"Astartes II ready to make its debut on Warhammer TV - Warhammer Community","description":"The action-packed Warhammer 40,000 animation Astartes II is released this week!","url":"https://www.warhammer-community.com/articles/jlqnjkyy/astartes-ii-ready-to-make-its-debut-on-warhammer-tv","urlToImage":"https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/whplus-dec15-2-share-xyac4omivd.jpg","publishedAt":"2026-12-15T14:35:09Z","content":"The pack includes a Mark VII helmet, a chest piece, and a left pauldron, each with Retributors insignia. Does this mean one of the indomitable Deathwatch Terminators is from the Retributors Chapter? … [+3618 chars]"},{"source":{"id":null,"name":"Nintendo Life"},"author":null,"title":"Nintendo Today! App Is Getting A Huge Refresh Later This Week - Nintendo Life","description":null,"url":"https://www.nintendolife.com/news/2026/12/nintendo-today-app-is-getting-a-huge-refresh-later-this-week","urlToImage":null,"publishedAt":"2026-12-15T14:30:00Z","content":"access blocked\r\nYour access to the internet has been suspended for minutes for repeatedly attempting to visit blocked websites.\r\nYou are logged in as (IP Address: ).\r\n{\"en\":{\"access_disabled\":\"Intern… [+5666 chars]"},{"source":{"id":null,"name":"9to5Mac"},"author":"Ben Lovejoy","title":"Here’s what it looks like to take the ‘brutally honest’ health age test in iOS 27.3 - 9to5Mac","description":"The redesigned Health app is one of the most significant changes in iOS 27.3, and it includes a longevity feature...","url":"https://9to5mac.com/2026/12/15/heres-what-it-looks-like-to-take-the-brutally-honest-health-age-test-in-ios-27-3/","urlToImage":"https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Apple-Health-age-test.jpeg?quality=82&strip=all&resize=1200,628","publishedAt":"2026-12-15T13:30:00Z","content":"The redesigned Health app is one of the most significant changes in iOS 27.3, and it includes a longevity feature which aims to compare your effective age in terms of health and fitness with your act… [+1760 chars]"}]}
+
+BRIEF: {
+  "mode": "news",
+  "angle": "ESO Director's 2026 End-of-Year Letter - elderscrollsonline.com",
+  "facts": [
+    "- ESO Director's 2026 End-of-Year Letter - elderscrollsonline.com",
+    "- Astartes II ready to make its debut on Warhammer TV - Warhammer Community \u2014 The action-packed Warhammer 40,000 animation Astartes II is released this week!",
+    "- Nintendo Today! App Is Getting A Huge Refresh Later This Week - Nintendo Life"
+  ],
+  "sources": [
+    {
+      "name": "Elderscrollsonline.com",
+      "url": "https://www.elderscrollsonline.com/en-us/agegate"
+    },
+    {
+      "name": "Warhammer-community.com",
+      "url": "https://www.warhammer-community.com/articles/jlqnjkyy/astartes-ii-ready-to-make-its-debut-on-warhammer-tv"
+    },
+    {
+      "name": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/nintendo-today-app-is-getting-a-huge-refresh-later-this-week"
+    }
+  ]
+}
+
+GENERATION PROMPT (user):
+Mode: news
+Angle/topic: ESO Director's 2026 End-of-Year Letter - elderscrollsonline.com
+
+Known facts:
+- ESO Director's 2026 End-of-Year Letter - elderscrollsonline.com
+- Astartes II ready to make its debut on Warhammer TV - Warhammer Community — The action-packed Warhammer 40,000 animation Astartes II is released this week!
+- Nintendo Today! App Is Getting A Huge Refresh Later This Week - Nintendo Life
+
+Write the blog post now.
+
