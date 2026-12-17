@@ -6084,3 +6084,33 @@ Known facts:
 
 Write the blog post now.
 
+=== Pipeline run 2026-12-17T13:56:54.636978 UTC ===
+
+MODE: evergreen
+
+DISCOVERED EVERGREEN TOPIC: API security best practices
+
+SOURCE COLLECTION URL: https://newsapi.org/v2/everything (q='API security best practices')
+
+SOURCE COLLECTION STATUS: 200
+
+SOURCE COLLECTION BODY: {"status":"ok","totalResults":224,"articles":[{"source":{"id":null,"name":"Amazon.com"},"author":"Amazon Web Services","title":"Amazon API Gateway announces API Portal","description":"Today, Amazon API Gateway announces API Portal, a new feature that discovers, governs, and documents the APIs and AI endpoints behind Amazon API Gateway, Application Load Balancer, and Amazon CloudFront across your AWS organization. \nMany organizations can't …","url":"https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-api-gateway-announces-api-portal/","urlToImage":null,"publishedAt":"2026-11-23T20:00:00Z","content":"Today, Amazon API Gateway announces API Portal, a new feature that discovers, governs, and documents the APIs and AI endpoints behind Amazon API Gateway, Application Load Balancer, and Amazon CloudFr… [+1513 chars]"},{"source":{"id":null,"name":"Help Net Security"},"author":"Zeljka Zorz","title":"Azure API Management vulnerability exploited to steal customers’ secrets","description":"Attackers have exploited a vulnerability in Azure API Management (APIM) to steal credentials stored in customers’ instances, Microsoft has warned. Among the victims are several Norwegian organizations, including energy companies Equinor and Skagerak Energi, a…","url":"https://www.helpnetsecurity.com/2026/11/24/azure-apim-vulnerability-credential-theft/","urlToImage":"https://img.helpnetsecurity.com/wp-content/uploads/2024/07/31124109/microsoft-azure-1500.webp","publishedAt":"2026-11-24T12:04:37Z","content":"Attackers have exploited a vulnerability in Azure API Management (APIM) to steal credentials stored in customers’ instances, Microsoft has warned.\r\nAmong the victims are several Norwegian organizatio… [+2904 chars]"},{"source":{"id":null,"name":"Hubspot.com"},"author":"Amy Rigby","title":"Claude Cowork skills: How they work and what to build","description":"If you’ve yet to understand Claude Cowork skills, let me help you out: Claude Cowork is a mode that can access your desktop files and complete tasks for you. A skill is a set of instructions that tell Claude exactly how to perform a specific workflow. When co…","url":"https://blog.hubspot.com/marketing/claude-cowork-skills","urlToImage":"https://53.fs1.hubspotusercontent-na1.net/hubfs/53/blogbot/claude-cowork-skills-featured-7780910.webp","publishedAt":"2026-11-19T13:30:03Z","content":"If youve yet to understand Claude Cowork skills, let me help you out: Claude Cowork is a mode that can access your desktop files and c
+
+No relevant/sourced articles available — proceeding with brief containing no sourced facts.
+
+BRIEF: {
+  "mode": "evergreen",
+  "angle": "API security best practices",
+  "facts": [],
+  "sources": []
+}
+
+GENERATION PROMPT (user):
+Mode: evergreen
+Angle/topic: API security best practices
+
+Known facts:
+(no specific sourced facts available)
+
+Write the blog post now.
+
