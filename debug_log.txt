@@ -6114,3 +6114,48 @@ Known facts:
 
 Write the blog post now.
 
+=== Pipeline run 2026-12-18T13:36:21.850270 UTC ===
+
+MODE: news
+
+SOURCE COLLECTION URL: https://newsapi.org/v2/top-headlines (top-headlines/technology)
+
+SOURCE COLLECTION STATUS: 200
+
+SOURCE COLLECTION BODY: {"status":"ok","totalResults":63,"articles":[{"source":{"id":null,"name":"Automaton-media.com"},"author":"Đorđe P","title":"Trails in the Sky the 3rd and Trails from Zero full 3D remakes officially in development, Nihon Falcom announces - AUTOMATON","description":"Nihon Falcom announced on December 17 that Trails in the Sky the 3rd and Trails from Zero will be getting full 3D remakes.","url":"https://automaton-media.com/en/news/trails-in-the-sky-the-3rd-and-trails-from-zero-full-3d-remakes-officially-in-development-nihon-falcom-announces/","urlToImage":"https://automaton-media.com/en/wp-content/uploads/2026/12/20261217-76845-header.jpg","publishedAt":"2026-12-17T05:00:00Z","content":"Nihon Falcom officially confirmed on December 17 that The Legend of Heroes: Trails in the Sky the 3rd and The Legend of Heroes: Trails from Zero will be getting fully remade in 3D. Release dates, sup… [+2248 chars]"},{"source":{"id":null,"name":"Nintendo Life"},"author":"Liam Doolan","title":"Mega Man: Dual Override English Voice Actors Officially Revealed - Nintendo Life","description":"Meet the cast","url":"https://www.nintendolife.com/news/2026/12/mega-man-dual-override-english-voice-actors-officially-revealed","urlToImage":"https://images.nintendolife.com/ab8fabe7a83fb/1280x720.jpg","publishedAt":"2026-12-17T00:00:00Z","content":"Image: Capcom\r\nCapcom just aired Mega Man's anniversary special and apart from a release date for Mega Man: Dual Override, it's also revealed the English voice cast in the game.\r\nThis covers not only… [+1336 chars]"},{"source":{"id":null,"name":"Foxweather.com"},"author":null,"title":"SpaceX to deorbit 1,000 Starlink satellites, sending them to a fiery end in Earth's atmosphere - FOX Weather","description":"Some 1,000 Starlink satellites are headed for a fiery farewell as SpaceX prepares to retire them through a series of controlled de-orbits. SpaceX is bringing the satellites back to Earth to keep up with safety criteria.","url":"https://www.foxweather.com/earth-space/spacex-decommission-starlink-satellites-return-atmosphere","urlToImage":"https://images.foxweather.com/static.foxweather.com/www.foxweather.com/content/uploads/2026/09/1024/512/gettyimages-2297030919-scaled.jpg?ve=1&tl=1","publishedAt":"2026-12-16T22:51:00Z","content":"Some 1,000 Starlink satellites are headed for a fiery farewell as SpaceX prepares to retire them through a series of controlled de-orbits.\r\nSpaceX is bringing the satellites back to Earth to keep up … [+1754 cha
+
+BRIEF: {
+  "mode": "news",
+  "angle": "Trails in the Sky the 3rd and Trails from Zero full 3D remakes officially in development, Nihon Falcom announces - AUTOMATON",
+  "facts": [
+    "- Trails in the Sky the 3rd and Trails from Zero full 3D remakes officially in development, Nihon Falcom announces - AUTOMATON \u2014 Nihon Falcom announced on December 17 that Trails in the Sky the 3rd and Trails from Zero will be getting full 3D remakes.",
+    "- Mega Man: Dual Override English Voice Actors Officially Revealed - Nintendo Life \u2014 Meet the cast",
+    "- SpaceX to deorbit 1,000 Starlink satellites, sending them to a fiery end in Earth's atmosphere - FOX Weather \u2014 Some 1,000 Starlink satellites are headed for a fiery farewell as SpaceX prepares to retire them through a series of controlled de-orbits. SpaceX is bringing the satellites back to Earth to keep up with safety criteria."
+  ],
+  "sources": [
+    {
+      "name": "Automaton-media.com",
+      "url": "https://automaton-media.com/en/news/trails-in-the-sky-the-3rd-and-trails-from-zero-full-3d-remakes-officially-in-development-nihon-falcom-announces/"
+    },
+    {
+      "name": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/mega-man-dual-override-english-voice-actors-officially-revealed"
+    },
+    {
+      "name": "Foxweather.com",
+      "url": "https://www.foxweather.com/earth-space/spacex-decommission-starlink-satellites-return-atmosphere"
+    }
+  ]
+}
+
+GENERATION PROMPT (user):
+Mode: news
+Angle/topic: Trails in the Sky the 3rd and Trails from Zero full 3D remakes officially in development, Nihon Falcom announces - AUTOMATON
+
+Known facts:
+- Trails in the Sky the 3rd and Trails from Zero full 3D remakes officially in development, Nihon Falcom announces - AUTOMATON — Nihon Falcom announced on December 17 that Trails in the Sky the 3rd and Trails from Zero will be getting full 3D remakes.
+- Mega Man: Dual Override English Voice Actors Officially Revealed - Nintendo Life — Meet the cast
+- SpaceX to deorbit 1,000 Starlink satellites, sending them to a fiery end in Earth's atmosphere - FOX Weather — Some 1,000 Starlink satellites are headed for a fiery farewell as SpaceX prepares to retire them through a series of controlled de-orbits. SpaceX is bringing the satellites back to Earth to keep up with safety criteria.
+
+Write the blog post now.
+
