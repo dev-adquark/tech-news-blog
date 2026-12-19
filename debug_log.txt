@@ -6159,3 +6159,38 @@ Known facts:
 
 Write the blog post now.
 
+=== Pipeline run 2026-12-19T12:55:07.707027 UTC ===
+
+MODE: evergreen
+
+DISCOVERED EVERGREEN TOPIC: edge computing use cases
+
+SOURCE COLLECTION URL: https://newsapi.org/v2/everything (q='edge computing use cases')
+
+SOURCE COLLECTION STATUS: 200
+
+SOURCE COLLECTION BODY: {"status":"ok","totalResults":111,"articles":[{"source":{"id":null,"name":"Livejournal.com"},"author":null,"title":"Software companies are trying to kill home computing","description":"If you use a computer or any other device which runs software on it, here's something which you might want to know: Software companies are not your friends, and in fact, they are trying to kill personal and home computing. The reason for this is simple: Softw…","url":"https://lateblt.livejournal.com/526188.html","urlToImage":"https://l-files.livejournal.net/og_image/2602278/2055?v=1784261761","publishedAt":"2026-11-18T23:49:18Z","content":"If you use a computer or any other device which runs software on it, here's something which you might want to know: Software companies are not your friends, and in fact, they are trying to kill perso… [+49348 chars]"},{"source":{"id":null,"name":"The Next Platform"},"author":"Jeff Burt","title":"Nvidia Partners with SpaceX to Launch Datacenters into Space","description":"It is going to be difficult for anyone in the greater Washington DC area this week to escape Nvidia’ ...","url":"https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880","urlToImage":"https://image.nextplatform.com/?imageId=5313884&width=1200","publishedAt":"2026-12-02T15:41:51Z","content":"It is going to be difficult for anyone in the greater Washington DC area this week to escape Nvidias gravity. Newly reinstalled chief executive officer Jensen Huang is in the nations capital for thre… [+6752 chars]"},{"source":{"id":null,"name":"Github.io"},"author":null,"title":"Notes on the Martinez-Rueda Polygon Clipping Algorithm: Segments to Paths","description":"The Martinez-Rueda algorithm computes boolean operations between polygons. It works at the segment level. This article describes the graph faces computation ...","url":"https://liorsinai.github.io/mathematics/2026/11/28/graph-computation.html","urlToImage":null,"publishedAt":"2026-11-30T07:12:59Z","content":"The Martinez-Rueda algorithm computes boolean operations between polygons. It works at the segment level. This article describes the graph faces computation algorithm which is used to convert those s… [+13228 chars]"},{"source":{"id":null,"name":"Yahoo Entertainment"},"author":"Andy Lin, Mackenzie Hawkins, Kari Lindberg","title":"Nvidia Blackwell chips turn up at China site tied to alleged spy Alice Huang","description":"(Bloomberg) -- A pair of Chinese firms
+
+BRIEF: {
+  "mode": "evergreen",
+  "angle": "edge computing use cases",
+  "facts": [
+    "- Software companies are trying to kill home computing \u2014 If you use a computer or any other device which runs software on it, here's something which you might want to know: Software companies are not your friends, and in fact, they are trying to kill personal and home computing. The reason for this is simple: Softw\u2026"
+  ],
+  "sources": [
+    {
+      "name": "Livejournal.com",
+      "url": "https://lateblt.livejournal.com/526188.html"
+    }
+  ]
+}
+
+GENERATION PROMPT (user):
+Mode: evergreen
+Angle/topic: edge computing use cases
+
+Known facts:
+- Software companies are trying to kill home computing — If you use a computer or any other device which runs software on it, here's something which you might want to know: Software companies are not your friends, and in fact, they are trying to kill personal and home computing. The reason for this is simple: Softw…
+
+Write the blog post now.
+
