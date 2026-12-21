@@ -6239,3 +6239,33 @@ Known facts:
 
 Write the blog post now.
 
+=== Pipeline run 2026-12-21T16:34:29.989550 UTC ===
+
+MODE: evergreen
+
+DISCOVERED EVERGREEN TOPIC: ransomware defense strategies
+
+SOURCE COLLECTION URL: https://newsapi.org/v2/everything (q='ransomware defense strategies')
+
+SOURCE COLLECTION STATUS: 200
+
+SOURCE COLLECTION BODY: {"status":"ok","totalResults":3,"articles":[{"source":{"id":null,"name":"Inside Higher Ed"},"author":"Kathryn Palmer","title":"The Year of the Higher Ed Cyber Hack","description":"The Year of the Higher Ed Cyber Hack\n\n \n\n\n \nkathryn.palmer…\n\nMon, 12/14/2026 - 03:00 AM\n\nIncreasingly sophisticated artificial intelligence tools have lowered the skill level required to hack systems that support higher education. One expert calls it “the tip…","url":"https://www.insidehighered.com/news/tech-innovation/administrative-tech/2026/12/14/2026-year-higher-ed-cyber-hack","urlToImage":"https://www.insidehighered.com/sites/default/files/2026-05/hacking_lock.jpg","publishedAt":"2026-12-14T08:00:00Z","content":"When a gang of cybercriminals hacked the popular learning management system Canvas in the spring, it disrupted finals week at hundreds of colleges and universities across the country. The hackers cla… [+6079 chars]"},{"source":{"id":null,"name":"Lifesciencesworld.com"},"author":"Ava Reynolds","title":"Who is Shadow son?","description":"Who is Shadow Son? Exploring the Murky Depths of Digital Espionage The term Shadow Son refers to a specialized form of cyber espionage, often involving the theft of sensitive familial or personal information for purposes of extortion, manipulation, or competi…","url":"https://www.lifesciencesworld.com/who-is-shadow-son/","urlToImage":null,"publishedAt":"2026-11-25T05:39:46Z","content":"The term Shadow Son refers to a specialized form of cyber espionage, often involving the theft of sensitive familial or personal information for purposes of extortion, manipulation, or competitive ad… [+9993 chars]"},{"source":{"id":null,"name":"Fortinet.com"},"author":"Carl Windsor","title":"2027 CISO Predictions and the Threat Horizon","description":"Fortinet’s CISO grades his 2026 predictions and looks ahead to 2027: AI agents as insider risk, machine-speed exploits, quantum urgency and survivability.…","url":"https://www.fortinet.com/blog/ciso-collective/2027-ciso-predictions-and-threat-horizon","urlToImage":null,"publishedAt":"2026-11-30T21:00:00Z","content":"Executive Summary\r\nLooking back at last year's predictions, they were largely accurate, albeit missing the sheer scale of what happened with the seismic shift and new developments in the AI industry,… [+36691 chars]"}]}
+
+No relevant/sourced articles available — proceeding with brief containing no sourced facts.
+
+BRIEF: {
+  "mode": "evergreen",
+  "angle": "ransomware defense strategies",
+  "facts": [],
+  "sources": []
+}
+
+GENERATION PROMPT (user):
+Mode: evergreen
+Angle/topic: ransomware defense strategies
+
+Known facts:
+(no specific sourced facts available)
+
+Write the blog post now.
+
