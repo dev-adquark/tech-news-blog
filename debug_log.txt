@@ -6269,3 +6269,48 @@ Known facts:
 
 Write the blog post now.
 
+=== Pipeline run 2026-12-22T14:45:54.919438 UTC ===
+
+MODE: news
+
+SOURCE COLLECTION URL: https://newsapi.org/v2/top-headlines (top-headlines/technology)
+
+SOURCE COLLECTION STATUS: 200
+
+SOURCE COLLECTION BODY: {"status":"ok","totalResults":68,"articles":[{"source":{"id":null,"name":"Warhammer-community.com"},"author":null,"title":"New plastic Javelin Land Speeders swoop into the Horus Heresy - Warhammer Community","description":"Get your first look at the new Legiones Astartes kit for the Age of Darkness.","url":"https://www.warhammer-community.com/articles/qed6k3lc/new-plastic-javelin-land-speeders-swoop-into-the-horus-heresy","urlToImage":"https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/thh_javelinreveal-dec21-2-share-4gytqwn3qf.jpg","publishedAt":"2026-12-21T13:57:30Z","content":"© Copyright Games Workshop Limited 2026. GW, Games Workshop, Citadel, White Dwarf, Space Marine, 40K, Warhammer, Warhammer 40,000, the Aquila Double-headed Eagle logo, Warhammer Age of Sigmar, Battle… [+1391 chars]"},{"source":{"id":null,"name":"Push Square"},"author":"Stephen Tailby","title":"50+ PS5 Games to Buy in PS Store's Massive January Sale - Push Square","description":"Prepare those wallets","url":"https://www.pushsquare.com/features/50plus-ps5-games-to-buy-in-ps-stores-massive-january-sale","urlToImage":"https://images.pushsquare.com/b7a3e1cb7889a/1280x720.jpg","publishedAt":"2026-12-21T13:00:00Z","content":"Running now through to 9th January 2027, thousands of PS5 and PS4 games are going cheap over the holiday period, and it's a lot to look through.If you don't have time to browse through all that, I've… [+6558 chars]"},{"source":{"id":null,"name":"Videocardz.com"},"author":null,"title":"ASUS teases new ROG Zephyrus gaming laptops for CES 2027 - VideoCardz.com","description":"ASUS will present its next Zephyrus gaming laptops on January 5. The teaser does not confirm which processors or graphics chips the 2027 models will use.","url":"https://videocardz.com/newz/asus-teases-new-rog-zephyrus-gaming-laptops-for-ces-2027","urlToImage":"https://cdn.videocardz.com/1/2026/12/1d12d.webp","publishedAt":"2026-12-21T12:27:50Z","content":"ASUS has released a 15-second teaser for its next generation of ROG Zephyrus laptops. The company confirms that the new systems will be presented at CES 2027, but it has yet to reveal their specifica… [+2900 chars]"},{"source":{"id":"google-news","name":"Google News"},"author":"Time Extension","title":"Donkey Kong '94's Long-Awaited Game Boy Color Fan Remaster Arrives This Christmas - Time Extension","description":null,"url":"https://news.google.com/rss/articles/CBMivwFBVV95cUxQeWozMzM1X3RyWHFDb0Y4eHp0LVdUek5aMHVsdDZqX2h4Q2N
+
+BRIEF: {
+  "mode": "news",
+  "angle": "New plastic Javelin Land Speeders swoop into the Horus Heresy - Warhammer Community",
+  "facts": [
+    "- New plastic Javelin Land Speeders swoop into the Horus Heresy - Warhammer Community \u2014 Get your first look at the new Legiones Astartes kit for the Age of Darkness.",
+    "- 50+ PS5 Games to Buy in PS Store's Massive January Sale - Push Square \u2014 Prepare those wallets",
+    "- ASUS teases new ROG Zephyrus gaming laptops for CES 2027 - VideoCardz.com \u2014 ASUS will present its next Zephyrus gaming laptops on January 5. The teaser does not confirm which processors or graphics chips the 2027 models will use."
+  ],
+  "sources": [
+    {
+      "name": "Warhammer-community.com",
+      "url": "https://www.warhammer-community.com/articles/qed6k3lc/new-plastic-javelin-land-speeders-swoop-into-the-horus-heresy"
+    },
+    {
+      "name": "Push Square",
+      "url": "https://www.pushsquare.com/features/50plus-ps5-games-to-buy-in-ps-stores-massive-january-sale"
+    },
+    {
+      "name": "Videocardz.com",
+      "url": "https://videocardz.com/newz/asus-teases-new-rog-zephyrus-gaming-laptops-for-ces-2027"
+    }
+  ]
+}
+
+GENERATION PROMPT (user):
+Mode: news
+Angle/topic: New plastic Javelin Land Speeders swoop into the Horus Heresy - Warhammer Community
+
+Known facts:
+- New plastic Javelin Land Speeders swoop into the Horus Heresy - Warhammer Community — Get your first look at the new Legiones Astartes kit for the Age of Darkness.
+- 50+ PS5 Games to Buy in PS Store's Massive January Sale - Push Square — Prepare those wallets
+- ASUS teases new ROG Zephyrus gaming laptops for CES 2027 - VideoCardz.com — ASUS will present its next Zephyrus gaming laptops on January 5. The teaser does not confirm which processors or graphics chips the 2027 models will use.
+
+Write the blog post now.
+
