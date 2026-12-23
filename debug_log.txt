@@ -6314,3 +6314,52 @@ Known facts:
 
 Write the blog post now.
 
+=== Pipeline run 2026-12-23T14:37:29.437599 UTC ===
+
+MODE: evergreen
+
+DISCOVERED EVERGREEN TOPIC: identity and access management trends
+
+SOURCE COLLECTION URL: https://newsapi.org/v2/everything (q='identity and access management trends')
+
+SOURCE COLLECTION STATUS: 200
+
+SOURCE COLLECTION BODY: {"status":"ok","totalResults":65,"articles":[{"source":{"id":null,"name":"Oreilly.com"},"author":"Mike Loukides","title":"Radar Trends to Watch: December 2026","description":"Co-authored with Claude November had no shortage of noteworthy events, but a string of outages grabbed most of the attention. Problems hit the FAA, the NSA, Microsoft, Apple, several major banks, and no doubt many other institutions. While it’s difficult to r…","url":"https://www.oreilly.com/radar/radar-trends-to-watch-december-2026/","urlToImage":"https://www.oreilly.com/radar/wp-content/uploads/sites/3/2023/06/radar-1400x950-1.png","publishedAt":"2026-12-01T11:54:12Z","content":"Co-authored with Claude\r\nNovember had no shortage of noteworthy events, but a string of outages grabbed most of the attention. Problems hit the FAA, the NSA, Microsoft, Apple, several major banks, an… [+18033 chars]"},{"source":{"id":"techradar","name":"TechRadar"},"author":"Sponsored","title":"Where data intrusions actually begin — evidence from a year of network traffic","description":"Phishing hasn’t gone away, but it’s no longer the biggest data breach contributor.","url":"https://www.techradar.com/pro/security/data-intrusion-network-phishing-comcast-business","urlToImage":"https://cdn.mos.cms.futurecdn.net/8ERGNCSGUZzKANzxFZU8Vb-1920-80.jpg","publishedAt":"2026-12-14T17:31:48Z","content":"Most data breaches no longer start with a phishing email, despite what you may think. And while phishing remains the most attempted way for cybercriminals to access data, its no longer the most succe… [+10215 chars]"},{"source":{"id":null,"name":"Hootsuite.com"},"author":"Erin Rodrigue","title":"AI social media assistant: What it does and how to choose one","description":"Save time with an AI social media assistant. Learn what it does, where it falls short, and how to choose the right one for your team.\nThe post AI social media assistant: What it does and how to choose one appeared first on Social Media Marketing & Management …","url":"https://blog.hootsuite.com/ai-social-media-assistant/","urlToImage":"https://blog.hootsuite.com/wp-content/uploads/2026/11/AI-social-media-assistant.png","publishedAt":"2026-12-07T08:18:00Z","content":"Chances are, you use AI at some point during your week. The catch is that it usually lives in a separate tab, away from your actual work.\r\nAn AI social media assistant is different. Keep reading to l… [+15930 chars]"},{"source":{"id":null,"name":"Hootsuite.com"},"author":"Colleen Chri
+
+BRIEF: {
+  "mode": "evergreen",
+  "angle": "identity and access management trends",
+  "facts": [
+    "- Radar Trends to Watch: December 2026 \u2014 Co-authored with Claude November had no shortage of noteworthy events, but a string of outages grabbed most of the attention. Problems hit the FAA, the NSA, Microsoft, Apple, several major banks, and no doubt many other institutions. While it\u2019s difficult to r\u2026",
+    "- AI social media assistant: What it does and how to choose one \u2014 Save time with an AI social media assistant. Learn what it does, where it falls short, and how to choose the right one for your team.\nThe post AI social media assistant: What it does and how to choose one appeared first on Social Media Marketing & Management \u2026",
+    "- Most popular social media apps in 2027, ranked by users \u2014 Which social media apps have the most users in 2027? Compare 14 platforms by monthly active users, audience, and best use for marketers.\nThe post Most popular social media apps in 2027, ranked by users appeared first on Social Media Marketing & Management Das\u2026"
+  ],
+  "sources": [
+    {
+      "name": "Oreilly.com",
+      "url": "https://www.oreilly.com/radar/radar-trends-to-watch-december-2026/"
+    },
+    {
+      "name": "Hootsuite.com",
+      "url": "https://blog.hootsuite.com/ai-social-media-assistant/"
+    },
+    {
+      "name": "Hootsuite.com",
+      "url": "https://blog.hootsuite.com/best-social-media-platforms/"
+    }
+  ]
+}
+
+GENERATION PROMPT (user):
+Mode: evergreen
+Angle/topic: identity and access management trends
+
+Known facts:
+- Radar Trends to Watch: December 2026 — Co-authored with Claude November had no shortage of noteworthy events, but a string of outages grabbed most of the attention. Problems hit the FAA, the NSA, Microsoft, Apple, several major banks, and no doubt many other institutions. While it’s difficult to r…
+- AI social media assistant: What it does and how to choose one — Save time with an AI social media assistant. Learn what it does, where it falls short, and how to choose the right one for your team.
+The post AI social media assistant: What it does and how to choose one appeared first on Social Media Marketing & Management …
+- Most popular social media apps in 2027, ranked by users — Which social media apps have the most users in 2027? Compare 14 platforms by monthly active users, audience, and best use for marketers.
+The post Most popular social media apps in 2027, ranked by users appeared first on Social Media Marketing & Management Das…
+
+Write the blog post now.
+
