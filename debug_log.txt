@@ -6363,3 +6363,48 @@ The post Most popular social media apps in 2027, ranked by users appeared first 
 
 Write the blog post now.
 
+=== Pipeline run 2026-12-24T14:36:54.660632 UTC ===
+
+MODE: news
+
+SOURCE COLLECTION URL: https://newsapi.org/v2/top-headlines (top-headlines/technology)
+
+SOURCE COLLECTION STATUS: 200
+
+SOURCE COLLECTION BODY: {"status":"ok","totalResults":63,"articles":[{"source":{"id":null,"name":"9to5google.com"},"author":"9to5Google Team","title":"The last-minute gift guide for a tech nerd who already has everything - 9to5Google","description":"Gifting is definitely more of an art than a science, so we’ve rounded up a handful of our favorite products,...","url":"http://9to5google.com/2026/12/23/some-gifts-that-might-be-perfect-for-the-tech-nerd-who-already-has-everything/","urlToImage":"https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gifts-for-tech-nerds.jpg?quality=82&strip=all&resize=1200,628","publishedAt":"2026-12-23T13:41:00Z","content":"Gifting is definitely more of an art than a science, so we’ve rounded up a handful of our favorite products, many of which are still on sale, to help you fill out those empty spots under the Christma… [+10092 chars]"},{"source":{"id":null,"name":"Warhammer-community.com"},"author":null,"title":"Return to Tallarn with the new Journal Tactica - Warhammer Community","description":"The Warhammer: The Horus Heresy Studio chats about the new rules supplement.","url":"https://www.warhammer-community.com/articles/f85xplor/return-to-tallarn-with-the-new-journal-tactica","urlToImage":"https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/thh_botp2-dec23-2-share-0rewnql3qf.jpg","publishedAt":"2026-12-23T12:56:08Z","content":"© Copyright Games Workshop Limited 2026. GW, Games Workshop, Citadel, White Dwarf, Space Marine, 40K, Warhammer, Warhammer 40,000, the Aquila Double-headed Eagle logo, Warhammer Age of Sigmar, Battle… [+1391 chars]"},{"source":{"id":null,"name":"Internet"},"author":"The Hacker News","title":"DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers - The Hacker News","description":"In tests, a DNSSEC flaw let BIND, Knot Resolver and PowerDNS Recursor mark forged addresses for nonexistent parent-zone names as authenticated.","url":"https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html","urlToImage":"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgKSCynIuNbXm-43phJhhIp1x-kJKrVoGSNt_cBiygzxv_7lkYzNb973NSjSIv6HBkVp0A03EjYpmtiGQmeyyBoMALYS4nttM1XGqFHudwQACBZfXQEfxN9AIrVfCT5Wv5h-Y8Oa1p4vgDsK8Ee8The2CFaTg97P98VB3xEAxUMPKGmoDyDgAzNbJolW2I/s1600/dnssec.jpg","publishedAt":"2026-12-23T12:56:00Z","content":null},{"source":{"id":"ars-technica","name":"Ars Technica"},"author":"Kyle Orland","title":"Ars Technica’s top video games of 2026 - Ars Techni
+
+BRIEF: {
+  "mode": "news",
+  "angle": "The last-minute gift guide for a tech nerd who already has everything - 9to5Google",
+  "facts": [
+    "- The last-minute gift guide for a tech nerd who already has everything - 9to5Google \u2014 Gifting is definitely more of an art than a science, so we\u2019ve rounded up a handful of our favorite products,...",
+    "- Return to Tallarn with the new Journal Tactica - Warhammer Community \u2014 The Warhammer: The Horus Heresy Studio chats about the new rules supplement.",
+    "- DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers - The Hacker News \u2014 In tests, a DNSSEC flaw let BIND, Knot Resolver and PowerDNS Recursor mark forged addresses for nonexistent parent-zone names as authenticated."
+  ],
+  "sources": [
+    {
+      "name": "9to5google.com",
+      "url": "http://9to5google.com/2026/12/23/some-gifts-that-might-be-perfect-for-the-tech-nerd-who-already-has-everything/"
+    },
+    {
+      "name": "Warhammer-community.com",
+      "url": "https://www.warhammer-community.com/articles/f85xplor/return-to-tallarn-with-the-new-journal-tactica"
+    },
+    {
+      "name": "Internet",
+      "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html"
+    }
+  ]
+}
+
+GENERATION PROMPT (user):
+Mode: news
+Angle/topic: The last-minute gift guide for a tech nerd who already has everything - 9to5Google
+
+Known facts:
+- The last-minute gift guide for a tech nerd who already has everything - 9to5Google — Gifting is definitely more of an art than a science, so we’ve rounded up a handful of our favorite products,...
+- Return to Tallarn with the new Journal Tactica - Warhammer Community — The Warhammer: The Horus Heresy Studio chats about the new rules supplement.
+- DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers - The Hacker News — In tests, a DNSSEC flaw let BIND, Knot Resolver and PowerDNS Recursor mark forged addresses for nonexistent parent-zone names as authenticated.
+
+Write the blog post now.
+
