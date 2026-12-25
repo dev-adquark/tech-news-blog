@@ -6408,3 +6408,33 @@ Known facts:
 
 Write the blog post now.
 
+=== Pipeline run 2026-12-25T14:29:26.071048 UTC ===
+
+MODE: evergreen
+
+DISCOVERED EVERGREEN TOPIC: cloud cost optimization strategies
+
+SOURCE COLLECTION URL: https://newsapi.org/v2/everything (q='cloud cost optimization strategies')
+
+SOURCE COLLECTION STATUS: 200
+
+SOURCE COLLECTION BODY: {"status":"ok","totalResults":24,"articles":[{"source":{"id":null,"name":"Lakefs.io"},"author":"Yahli Ramberg, Ariel Shaqed Scolnicov","title":"LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage","description":"S3 FUSE mount performance: lakeFS Mount beat Mountpoint for Amazon S3 on cold and warm reads in the MLPerf Storage benchmark. Here is how we built it.","url":"https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/","urlToImage":"https://lakefs.io/wp-content/uploads/2022/03/Share-image_1200x630-2.png","publishedAt":"2026-12-12T10:20:18Z","content":"lakeFS lets you access your data with regular filesystem operations through lakeFS Mount.. Oz Katz, our CTO, covered the bigger picture of data lake mounts and where lakeFS Mount fits in a previous p… [+17077 chars]"},{"source":{"id":null,"name":"Cloudtweaks.com"},"author":"Randy Ferguson","title":"Cloud-Native Communications: How Operators Are Making the Move","description":"Navigating The Transition to Cloud-Native Communications Cloud-Native Communications Cloud-native functions accounted for 36% of mobile core network function spending in 2025, according to Analysys Mason, and the firm expects that share to reach 76% by 2030, …","url":"https://cloudtweaks.com/2026/12/cloud-native-communications-how-operators/","urlToImage":"https://cloudtweaks.com/wp-content/uploads/2023/10/author-randy.webp","publishedAt":"2026-12-01T12:13:33Z","content":"Cloud-Native Communications\r\nCloud-native functions accounted for 36% of mobile core network function spending in 2025, according to Analysys Mason, and the firm expects that share to reach 76% by 20… [+9587 chars]"},{"source":{"id":null,"name":"Talkpython.fm"},"author":"Michael Kennedy","title":"Talk Python to Me: #573: Polars 2.0 and the Nanook Release","description":"What happens when your data is bigger than your RAM? With pandas, you crash. Or you rewrite everything for a different framework. Ritchie Vink is back on the show. He created Polars, and Polars 2.0 just flipped a big default. Every lazy query now runs on the …","url":"https://talkpython.fm/episodes/show/573/polars-2.0-and-the-nanook-release","urlToImage":"https://cdn-podcast.talkpython.fm/episodes/youtube_image/-uSCv3V8AP4/polars-2.0-and-the-nanook-release.jpg?v=1","publishedAt":"2026-12-17T21:15:29Z","content":"Collapse transcript\r\n00:00 What happens when your data is bigger than RAM?\r\n00:02 With pandas, you crash, or you rewrite everything for a different framework.\r\n00:0
+
+No relevant/sourced articles available — proceeding with brief containing no sourced facts.
+
+BRIEF: {
+  "mode": "evergreen",
+  "angle": "cloud cost optimization strategies",
+  "facts": [],
+  "sources": []
+}
+
+GENERATION PROMPT (user):
+Mode: evergreen
+Angle/topic: cloud cost optimization strategies
+
+Known facts:
+(no specific sourced facts available)
+
+Write the blog post now.
+
