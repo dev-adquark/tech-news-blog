@@ -6438,3 +6438,48 @@ Known facts:
 
 Write the blog post now.
 
+=== Pipeline run 2026-12-26T13:56:23.314288 UTC ===
+
+MODE: news
+
+SOURCE COLLECTION URL: https://newsapi.org/v2/top-headlines (top-headlines/technology)
+
+SOURCE COLLECTION STATUS: 200
+
+SOURCE COLLECTION BODY: {"status":"ok","totalResults":65,"articles":[{"source":{"id":"fox-news","name":"Fox News"},"author":null,"title":"Android phones can now share photos with a simple tap - Fox News","description":"Google's Android Tap to Share lets you send photos in Google Photos by tapping two phones together, but an unlocked phone could trigger a request.","url":"https://www.foxnews.com/tech/android-phones-share-photos-simple-tap","urlToImage":"https://static.foxnews.com/foxnews.com/content/uploads/2026/02/meta-lawsuit-photo-1.jpg","publishedAt":"2026-12-25T12:28:33Z","content":"Google just made it easier to get those holiday photos before everyone heads home. With Android Tap to Share, you can now open a picture in Google Photos and touch two compatible phones together to s… [+8491 chars]"},{"source":{"id":"google-news","name":"Google News"},"author":"Steam Deck HQ","title":"Mario Party Trinity Combines The First 3 Mario Party Games Into One, And It’s Incredible - Steam Deck HQ","description":null,"url":"https://news.google.com/rss/articles/CBMihgFBVV95cUxNb1VZdDVWTGZQQ2NHNGxDcDVSNjJqM1JiZWd1V05tNFZIdHkzYXh2MGd6NjZ2azc2OEE4c0J6dmF5R2QyX1BURWdvTkJlRjVpa1RWRl9TVlRNODNGOElJcVlyeXhXZXRyNEJ0OS15SHlldGhYOC1wbi02RWZaUlJLSlc5dFBmZw?oc=5","urlToImage":null,"publishedAt":"2026-12-25T11:21:41Z","content":null},{"source":{"id":null,"name":"My Nintendo News"},"author":"Sickr","title":"Leaked Pokemon Winds & Waves battle gameplay surfaces on Christmas Day - My Nintendo News","description":"To celebrate the fact that it is now finally Christmas Day, Pokemon leak station Centro Leaks has shared some Pokemon Winds & Waves battle gameplay. The previously unreleased footage shows an…","url":"https://mynintendonews.com/2026/12/25/leaked-pokemon-winds-waves-battle-gameplay-surface-on-christmas/","urlToImage":"https://i0.wp.com/mynintendonews.com/wp-content/uploads/2026/06/pokemon_winds_and_waves.jpg?fit=2880%2C1480&ssl=1","publishedAt":"2026-12-25T10:21:50Z","content":"To celebrate the fact that it is now finally Christmas Day, Pokemon leak station Centro Leaks has shared some Pokemon Winds &amp; Waves battle gameplay. The previously unreleased footage shows an ove… [+435 chars]"},{"source":{"id":null,"name":"Internet"},"author":"The Hacker News","title":"iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap - The Hacker News","description":"Calif used a now-patched iOS certificate flaw to make an iPhone set to Contacts Only open a PDF via AirDrop w
+
+BRIEF: {
+  "mode": "news",
+  "angle": "Android phones can now share photos with a simple tap - Fox News",
+  "facts": [
+    "- Android phones can now share photos with a simple tap - Fox News \u2014 Google's Android Tap to Share lets you send photos in Google Photos by tapping two phones together, but an unlocked phone could trigger a request.",
+    "- Mario Party Trinity Combines The First 3 Mario Party Games Into One, And It\u2019s Incredible - Steam Deck HQ",
+    "- Leaked Pokemon Winds & Waves battle gameplay surfaces on Christmas Day - My Nintendo News \u2014 To celebrate the fact that it is now finally Christmas Day, Pokemon leak station Centro Leaks has shared some Pokemon Winds & Waves battle gameplay. The previously unreleased footage shows an\u2026"
+  ],
+  "sources": [
+    {
+      "name": "Fox News",
+      "url": "https://www.foxnews.com/tech/android-phones-share-photos-simple-tap"
+    },
+    {
+      "name": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNb1VZdDVWTGZQQ2NHNGxDcDVSNjJqM1JiZWd1V05tNFZIdHkzYXh2MGd6NjZ2azc2OEE4c0J6dmF5R2QyX1BURWdvTkJlRjVpa1RWRl9TVlRNODNGOElJcVlyeXhXZXRyNEJ0OS15SHlldGhYOC1wbi02RWZaUlJLSlc5dFBmZw?oc=5"
+    },
+    {
+      "name": "My Nintendo News",
+      "url": "https://mynintendonews.com/2026/12/25/leaked-pokemon-winds-waves-battle-gameplay-surface-on-christmas/"
+    }
+  ]
+}
+
+GENERATION PROMPT (user):
+Mode: news
+Angle/topic: Android phones can now share photos with a simple tap - Fox News
+
+Known facts:
+- Android phones can now share photos with a simple tap - Fox News — Google's Android Tap to Share lets you send photos in Google Photos by tapping two phones together, but an unlocked phone could trigger a request.
+- Mario Party Trinity Combines The First 3 Mario Party Games Into One, And It’s Incredible - Steam Deck HQ
+- Leaked Pokemon Winds & Waves battle gameplay surfaces on Christmas Day - My Nintendo News — To celebrate the fact that it is now finally Christmas Day, Pokemon leak station Centro Leaks has shared some Pokemon Winds & Waves battle gameplay. The previously unreleased footage shows an…
+
+Write the blog post now.
+
