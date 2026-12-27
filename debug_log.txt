@@ -6483,3 +6483,44 @@ Known facts:
 
 Write the blog post now.
 
+=== Pipeline run 2026-12-27T14:10:49.885517 UTC ===
+
+MODE: evergreen
+
+DISCOVERED EVERGREEN TOPIC: API security best practices
+
+SOURCE COLLECTION URL: https://newsapi.org/v2/everything (q='API security best practices')
+
+SOURCE COLLECTION STATUS: 200
+
+SOURCE COLLECTION BODY: {"status":"ok","totalResults":346,"articles":[{"source":{"id":null,"name":"Github.io"},"author":"AWS","title":"Recommended WAF Rule Order - AWS Security Services Best Practices","description":"Home Amazon Certificate Services Best Practices Amazon Detective Best Practices Amazon GuardDuty Best Practices Amazon Inspector Best Practices Amazon Macie Best Practices AWS Continuum Best Practices AWS IAM Access Analyzer Best Practices AWS Security Hub Be…","url":"https://aws.github.io/aws-security-services-best-practices/guides/waf/recommended-waf-rule-order/docs/","urlToImage":null,"publishedAt":"2026-12-19T12:28:10Z","content":"Rule evaluation order is one of the most impactful decisions you make when configuring an AWS WAF protection pack. Rules are evaluated in the order they appear, and terminating actions (Allow and Blo… [+8170 chars]"},{"source":{"id":null,"name":"Claude.dev"},"author":"Lydia Hallie","title":"Rethinking Claude Code best practices / claude.dev Blog","description":"Our best practices for Claude Code have shifted a lot this year. They used to be about the prompt; you wanted to make sure that you were prompting the model in the right way, and giving it enough context to work with. Now they're a lot more about your setup. …","url":"https://claude.dev/blog/rethinking-claude-code-best-practices/","urlToImage":"https://claude.dev/blog/rethinking-claude-code-best-practices/og.png","publishedAt":"2026-12-17T01:34:42Z","content":"Our best practices for Claude Code have shifted a lot this year. They used to be about the prompt; you wanted to make sure that you were prompting the model in the right way, and giving it enough con… [+64772 chars]"},{"source":{"id":null,"name":"Blogspot.com"},"author":"Seth Michael Larson","title":"Python Software Foundation: Announcing the PSF Security Roadmap for Python and PyPI","description":null,"url":"https://pyfound.blogspot.com/2026/11/psf-security-roadmap-2027.html","urlToImage":"https://s3.dualstack.us-east-2.amazonaws.com/pythondotorg-assets/media/psf/grants/report-2006-10/psf-logo.png","publishedAt":"2026-11-30T15:03:07Z","content":"The PSF Strategic Plan was announced in September this year, and among the top program goals for the next five years are “Securing Python's Software Supply Chain and Distribution Infrastructure” and … [+12525 chars]"},{"source":{"id":null,"name":"Amazon.com"},"author":"Amazon Web Services","title":"Simplify your network operations with AWS Ops Agent for networking, now available in
+
+BRIEF: {
+  "mode": "evergreen",
+  "angle": "API security best practices",
+  "facts": [
+    "- Recommended WAF Rule Order - AWS Security Services Best Practices \u2014 Home Amazon Certificate Services Best Practices Amazon Detective Best Practices Amazon GuardDuty Best Practices Amazon Inspector Best Practices Amazon Macie Best Practices AWS Continuum Best Practices AWS IAM Access Analyzer Best Practices AWS Security Hub Be\u2026",
+    "- Rethinking Claude Code best practices / claude.dev Blog \u2014 Our best practices for Claude Code have shifted a lot this year. They used to be about the prompt; you wanted to make sure that you were prompting the model in the right way, and giving it enough context to work with. Now they're a lot more about your setup. \u2026"
+  ],
+  "sources": [
+    {
+      "name": "Github.io",
+      "url": "https://aws.github.io/aws-security-services-best-practices/guides/waf/recommended-waf-rule-order/docs/"
+    },
+    {
+      "name": "Claude.dev",
+      "url": "https://claude.dev/blog/rethinking-claude-code-best-practices/"
+    }
+  ]
+}
+
+GENERATION PROMPT (user):
+Mode: evergreen
+Angle/topic: API security best practices
+
+Known facts:
+- Recommended WAF Rule Order - AWS Security Services Best Practices — Home Amazon Certificate Services Best Practices Amazon Detective Best Practices Amazon GuardDuty Best Practices Amazon Inspector Best Practices Amazon Macie Best Practices AWS Continuum Best Practices AWS IAM Access Analyzer Best Practices AWS Security Hub Be…
+- Rethinking Claude Code best practices / claude.dev Blog — Our best practices for Claude Code have shifted a lot this year. They used to be about the prompt; you wanted to make sure that you were prompting the model in the right way, and giving it enough context to work with. Now they're a lot more about your setup. …
+
+Write the blog post now.
+
