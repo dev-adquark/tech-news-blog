@@ -6524,3 +6524,48 @@ Known facts:
 
 Write the blog post now.
 
+=== Pipeline run 2026-12-28T17:28:06.460311 UTC ===
+
+MODE: news
+
+SOURCE COLLECTION URL: https://newsapi.org/v2/top-headlines (top-headlines/technology)
+
+SOURCE COLLECTION STATUS: 200
+
+SOURCE COLLECTION BODY: {"status":"ok","totalResults":68,"articles":[{"source":{"id":"google-news","name":"Google News"},"author":"Kotaku","title":"Doja Cat Is Unloading On Square Enix: ‘Your Website Is So Garbage’ - Kotaku","description":null,"url":"https://news.google.com/rss/articles/CBMimAFBVV95cUxNNmZpVzg5cTBPbmtWWWVrRUVoVWFzeEFqejltMTlDQ3ZWMTEzcGNicXdQZFROdDc0Z0NvYUhvdjQzMXFFZm9aWExqQlJEQ0oteE1iLUJHNlg3bzNKU0pEcnd1OGFWdXZVYmx4WUZMYlFNSG4tVnJVRDJxWnJaeGQyUFRwRVctOXFxOWVTNDZ4eDAtZEVNYTZNcg?oc=5","urlToImage":null,"publishedAt":"2026-12-27T16:41:43Z","content":null},{"source":{"id":null,"name":"Sonyalpharumors.com"},"author":"Andrea","title":"Every New Sony Camera Coming in 2027 (A7S IV, A7C III, A9 IV?) - SonyAlphaRumors","description":"2027 is going to be a big year for Sony. These are my predictions for every Sony camera and lens coming next year, plus the one that could steal the show.","url":"https://www.sonyalpharumors.com/every-new-sony-camera-coming-in-2027-a7s-iv-a7c-iii-a9-iv/","urlToImage":"https://www.sonyalpharumors.com/wp-content/uploads/2026/12/youtube-WQs1asnwg50.jpg","publishedAt":"2026-12-27T14:44:22Z","content":null},{"source":{"id":"the-verge","name":"The Verge"},"author":"Cameron Faulkner","title":"The latest Yoto Mini is my kid’s favorite (and only) gadget - The Verge","description":"The 2026 Yoto Mini is the company’s most durable, feature-packed music player to date. It uses the same cards as previous models, only with better audio quality.","url":"https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on","urlToImage":"https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/yoto1.jpg?quality=90&strip=all&crop=13.6%2C23.344192225089%2C68.799993896484%2C54.03161795955&w=1200","publishedAt":"2026-12-27T14:00:00Z","content":"<ul><li></li><li></li><li></li></ul>\r\nThe fourth-gen model is a modern, kid-friendly music player with physical media support in the loosest possible sense.\r\nThe fourth-gen model is a modern, kid-fri… [+6622 chars]"},{"source":{"id":"axios","name":"Axios"},"author":"Ina Fried","title":"AI is done waiting for your prompts, heralding a new era - Axios","description":"OpenAI, Google, Microsoft and Meta say they're building agents that know when to stay quiet","url":"https://www.axios.com/2026/12/27/proactive-ai-agents-prompts","urlToImage":"https://images.axios.com/3F2sQH3hUBPCcXtzXliJG4vu2Fs=/0x0:1920x1080/1366x768/2026/12/16/1797446033342.jpeg","publishedAt":"2026-12-27T13:55:38Z","content":"For the
+
+BRIEF: {
+  "mode": "news",
+  "angle": "Doja Cat Is Unloading On Square Enix: \u2018Your Website Is So Garbage\u2019 - Kotaku",
+  "facts": [
+    "- Doja Cat Is Unloading On Square Enix: \u2018Your Website Is So Garbage\u2019 - Kotaku",
+    "- Every New Sony Camera Coming in 2027 (A7S IV, A7C III, A9 IV?) - SonyAlphaRumors \u2014 2027 is going to be a big year for Sony. These are my predictions for every Sony camera and lens coming next year, plus the one that could steal the show.",
+    "- The latest Yoto Mini is my kid\u2019s favorite (and only) gadget - The Verge \u2014 The 2026 Yoto Mini is the company\u2019s most durable, feature-packed music player to date. It uses the same cards as previous models, only with better audio quality."
+  ],
+  "sources": [
+    {
+      "name": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNmZpVzg5cTBPbmtWWWVrRUVoVWFzeEFqejltMTlDQ3ZWMTEzcGNicXdQZFROdDc0Z0NvYUhvdjQzMXFFZm9aWExqQlJEQ0oteE1iLUJHNlg3bzNKU0pEcnd1OGFWdXZVYmx4WUZMYlFNSG4tVnJVRDJxWnJaeGQyUFRwRVctOXFxOWVTNDZ4eDAtZEVNYTZNcg?oc=5"
+    },
+    {
+      "name": "Sonyalpharumors.com",
+      "url": "https://www.sonyalpharumors.com/every-new-sony-camera-coming-in-2027-a7s-iv-a7c-iii-a9-iv/"
+    },
+    {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on"
+    }
+  ]
+}
+
+GENERATION PROMPT (user):
+Mode: news
+Angle/topic: Doja Cat Is Unloading On Square Enix: ‘Your Website Is So Garbage’ - Kotaku
+
+Known facts:
+- Doja Cat Is Unloading On Square Enix: ‘Your Website Is So Garbage’ - Kotaku
+- Every New Sony Camera Coming in 2027 (A7S IV, A7C III, A9 IV?) - SonyAlphaRumors — 2027 is going to be a big year for Sony. These are my predictions for every Sony camera and lens coming next year, plus the one that could steal the show.
+- The latest Yoto Mini is my kid’s favorite (and only) gadget - The Verge — The 2026 Yoto Mini is the company’s most durable, feature-packed music player to date. It uses the same cards as previous models, only with better audio quality.
+
+Write the blog post now.
+
