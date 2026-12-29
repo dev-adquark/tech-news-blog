@@ -6569,3 +6569,33 @@ Known facts:
 
 Write the blog post now.
 
+=== Pipeline run 2026-12-29T15:35:38.834097 UTC ===
+
+MODE: evergreen
+
+DISCOVERED EVERGREEN TOPIC: passwordless authentication adoption
+
+SOURCE COLLECTION URL: https://newsapi.org/v2/everything (q='passwordless authentication adoption')
+
+SOURCE COLLECTION STATUS: 200
+
+SOURCE COLLECTION BODY: {"status":"ok","totalResults":0,"articles":[]}
+
+No relevant/sourced articles available — proceeding with brief containing no sourced facts.
+
+BRIEF: {
+  "mode": "evergreen",
+  "angle": "passwordless authentication adoption",
+  "facts": [],
+  "sources": []
+}
+
+GENERATION PROMPT (user):
+Mode: evergreen
+Angle/topic: passwordless authentication adoption
+
+Known facts:
+(no specific sourced facts available)
+
+Write the blog post now.
+
