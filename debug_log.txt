@@ -6599,3 +6599,48 @@ Known facts:
 
 Write the blog post now.
 
+=== Pipeline run 2026-12-30T14:51:30.455655 UTC ===
+
+MODE: news
+
+SOURCE COLLECTION URL: https://newsapi.org/v2/top-headlines (top-headlines/technology)
+
+SOURCE COLLECTION STATUS: 200
+
+SOURCE COLLECTION BODY: {"status":"ok","totalResults":68,"articles":[{"source":{"id":null,"name":"Internet"},"author":"The Hacker News","title":"New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules - The Hacker News","description":"Researchers used fragmented IPv6 traffic to bypass a Linux firewall rule and reach a blocked SSH service that still required authentication.","url":"https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html","urlToImage":"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqR9xOVgMIxkqZHcG99QOTHYQ3VQDz2B0sVRa2M6uSFTWmzGpn6X7craZC0bCwAWT142EmDEIUY09jAVJKFhD63Pepv3OP5eHZjXlZ61xqRaMwGrjSdhVoEPvlveL84KcPWnuGhxpLIRHcM1yFgkjmgORAjnuBV5XxBQmtfgDyYml0KRryXnp0mYqjyok/s1600/linux-firew.jpg","publishedAt":"2026-12-29T12:46:00Z","content":null},{"source":{"id":null,"name":"Ofdollarsanddata.com"},"author":"Nick Maggiulli","title":"The End of an Era - Of Dollars And Data","description":"On 10 years of weekly blogging and why AI is changing what it means to write online.","url":"https://ofdollarsanddata.com/the-end-of-an-era/","urlToImage":"https://ofdollarsanddata.com/wp-content/uploads/2026/12/2026_12_10_notebook-1024x769.jpg","publishedAt":"2026-12-29T12:45:10Z","content":"As of today, I’ve officially been blogging weekly at OfDollarsAndData.com for 10 years! As a result, I wanted to take you through my journey here over the last decade. I’ll cover the good, the bad, a… [+8282 chars]"},{"source":{"id":null,"name":"Pure Xbox"},"author":"Craig Reid","title":"Rockstar Adds Highly Requested 'Vignette Removal' To GTA 6, But There's A Snag - Pure Xbox","description":"Datamine reveals it's there, but where?","url":"https://www.purexbox.com/news/2026/12/rockstar-adds-highly-requested-vignette-removal-to-gta-6-but-theres-a-snag","urlToImage":"https://images.purexbox.com/04085b8856af0/1280x720.jpg","publishedAt":"2026-12-29T12:00:00Z","content":"Image: Pure Xbox\r\nRockstar Games looks set to add a filter toggle to remove that pesky vignette, finally letting GTA 6 players turn off those dark edges.\r\nAccording to dataminer Tex2, a new \"Reduce V… [+1397 chars]"},{"source":{"id":null,"name":"New York Post"},"author":"Alex Mitchell","title":"Exclusive | Fast money: Inside a Long Island exec’s multimillion-dollar hunt for rare hot rods - New York Post","description":"“It’s an investment that you can interact with, that you can drive. It’s rolling art.”","url":"https://nypost.com/2026/12/29/us-news/ins
+
+BRIEF: {
+  "mode": "news",
+  "angle": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules - The Hacker News",
+  "facts": [
+    "- New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules - The Hacker News \u2014 Researchers used fragmented IPv6 traffic to bypass a Linux firewall rule and reach a blocked SSH service that still required authentication.",
+    "- The End of an Era - Of Dollars And Data \u2014 On 10 years of weekly blogging and why AI is changing what it means to write online.",
+    "- Rockstar Adds Highly Requested 'Vignette Removal' To GTA 6, But There's A Snag - Pure Xbox \u2014 Datamine reveals it's there, but where?"
+  ],
+  "sources": [
+    {
+      "name": "Internet",
+      "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html"
+    },
+    {
+      "name": "Ofdollarsanddata.com",
+      "url": "https://ofdollarsanddata.com/the-end-of-an-era/"
+    },
+    {
+      "name": "Pure Xbox",
+      "url": "https://www.purexbox.com/news/2026/12/rockstar-adds-highly-requested-vignette-removal-to-gta-6-but-theres-a-snag"
+    }
+  ]
+}
+
+GENERATION PROMPT (user):
+Mode: news
+Angle/topic: New "BunkerBuster" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules - The Hacker News
+
+Known facts:
+- New "BunkerBuster" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules - The Hacker News — Researchers used fragmented IPv6 traffic to bypass a Linux firewall rule and reach a blocked SSH service that still required authentication.
+- The End of an Era - Of Dollars And Data — On 10 years of weekly blogging and why AI is changing what it means to write online.
+- Rockstar Adds Highly Requested 'Vignette Removal' To GTA 6, But There's A Snag - Pure Xbox — Datamine reveals it's there, but where?
+
+Write the blog post now.
+
