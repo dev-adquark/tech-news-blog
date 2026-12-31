@@ -6644,3 +6644,44 @@ Known facts:
 
 Write the blog post now.
 
+=== Pipeline run 2026-12-31T15:01:37.886437 UTC ===
+
+MODE: evergreen
+
+DISCOVERED EVERGREEN TOPIC: open source software supply chain security
+
+SOURCE COLLECTION URL: https://newsapi.org/v2/everything (q='open source software supply chain security')
+
+SOURCE COLLECTION STATUS: 200
+
+SOURCE COLLECTION BODY: {"status":"ok","totalResults":151,"articles":[{"source":{"id":null,"name":"Hackaday"},"author":"Mike Kershaw","title":"This Week In Security: MediaTek Wi-Fi, Dirty Wrap, NemesIIS Fallout, AI Hulud","description":"If you have a router running stock firmware with a MediaTek Wi-Fi chipset, there’s a decent chance anyone in radio range can join your network without the password. [Mohammed al-Ramadany] …read more","url":"https://hackaday.com/2026/12/18/this-week-in-security-mediatek-wi-fi-dirty-wrap-nemesiis-fallout-ai-hulud/","urlToImage":"https://hackaday.com/wp-content/uploads/2016/01/darkarts.jpg","publishedAt":"2026-12-18T15:00:11Z","content":"If you have a router running stock firmware with a MediaTek Wi-Fi chipset, there’s a decent chance anyone in radio range can join your network without the password. [Mohammed al-Ramadany] posted a fu… [+37236 chars]"},{"source":{"id":null,"name":"Vurt.org"},"author":null,"title":"Why I Am Leaving Canonical","description":"Comments","url":"https://vurt.org/articles/leaving-canonical/","urlToImage":null,"publishedAt":"2026-12-13T23:31:19Z","content":"My last day at Canonical will be 31st December 2026.2021¶\r\nI joined Canonical five-and-a-half years ago, to become a director of engineering and the companys head of documentation.\r\nI didnt know what… [+6060 chars]"},{"source":{"id":null,"name":"Amazon.com"},"author":"Amazon Web Services","title":"Introducing AWS Continuum for software supply chain (Preview)","description":"Today, AWS announces the preview of AWS Continuum for software supply chain, a capability of AWS Continuum that helps protect developers and AI agents from supply chain attacks, so teams can build on open source with confidence. Its blocking capability is now…","url":"https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-software-supply-chain-preview/","urlToImage":null,"publishedAt":"2026-12-01T16:00:00Z","content":"Today, AWS announces the preview of AWS Continuum for software supply chain, a capability of AWS Continuum that helps protect developers and AI agents from supply chain attacks, so teams can build on… [+1909 chars]"},{"source":{"id":null,"name":"Googleblog.com"},"author":"Google Open Source","title":"This Week in Open Source for December 4, 2026","description":"Explore vibe-coded synth firmware, AI pull request gates, ACCESSIBILITY.md, Open-VSX security, OpenSSF Prague updates, and open CFPs in TWiOS #24.","url":"https://opensource.googleblog.com/2026/12/this-week-in-open-source-
+
+BRIEF: {
+  "mode": "evergreen",
+  "angle": "open source software supply chain security",
+  "facts": [
+    "- Introducing AWS Continuum for software supply chain (Preview) \u2014 Today, AWS announces the preview of AWS Continuum for software supply chain, a capability of AWS Continuum that helps protect developers and AI agents from supply chain attacks, so teams can build on open source with confidence. Its blocking capability is now\u2026",
+    "- This Week in Open Source for December 4, 2026 \u2014 Explore vibe-coded synth firmware, AI pull request gates, ACCESSIBILITY.md, Open-VSX security, OpenSSF Prague updates, and open CFPs in TWiOS #24."
+  ],
+  "sources": [
+    {
+      "name": "Amazon.com",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-software-supply-chain-preview/"
+    },
+    {
+      "name": "Googleblog.com",
+      "url": "https://opensource.googleblog.com/2026/12/this-week-in-open-source-for-december-4.html"
+    }
+  ]
+}
+
+GENERATION PROMPT (user):
+Mode: evergreen
+Angle/topic: open source software supply chain security
+
+Known facts:
+- Introducing AWS Continuum for software supply chain (Preview) — Today, AWS announces the preview of AWS Continuum for software supply chain, a capability of AWS Continuum that helps protect developers and AI agents from supply chain attacks, so teams can build on open source with confidence. Its blocking capability is now…
+- This Week in Open Source for December 4, 2026 — Explore vibe-coded synth firmware, AI pull request gates, ACCESSIBILITY.md, Open-VSX security, OpenSSF Prague updates, and open CFPs in TWiOS #24.
+
+Write the blog post now.
+
