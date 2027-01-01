@@ -6685,3 +6685,48 @@ Known facts:
 
 Write the blog post now.
 
+=== Pipeline run 2027-01-01T15:32:43.360600 UTC ===
+
+MODE: news
+
+SOURCE COLLECTION URL: https://newsapi.org/v2/top-headlines (top-headlines/technology)
+
+SOURCE COLLECTION STATUS: 200
+
+SOURCE COLLECTION BODY: {"status":"ok","totalResults":68,"articles":[{"source":{"id":null,"name":"The Seattle Times"},"author":"Alexis Weisend","title":"Downtown Seattle high-rise office tower sells for less than half of prepandemic price - The Seattle Times","description":"Spear Street Capital, a San Francisco real estate firm, bought it from Blackstone, which had paid $612 million to purchase the tower in 2019.","url":"https://www.seattletimes.com/business/real-estate/u-s-bank%e2%81%a0-center-fetches-256m-less-than-half-of-prepandemic-price/","urlToImage":"https://images.seattletimes.com/wp-content/uploads/2026/12/12312026_tzr_tzr_070206.jpg?d=1200x630","publishedAt":"2026-12-31T16:02:00Z","content":"The final price for the U.S. Bank Center in downtown Seattle has been revealed and its even lower than earlier dismal projections.\r\nThe New York-based investment giant Blackstone sold the 44-story sk… [+1056 chars]"},{"source":{"id":null,"name":"Warhammer-community.com"},"author":null,"title":"Warhammer Miniature of the Year 2026 – The winners revealed - Warhammer Community","description":"Take a look at your top picks from 2026.","url":"https://www.warhammer-community.com/articles/ziurtrih/warhammer-miniature-of-the-year-2026-the-winners-revealed","urlToImage":"https://assets.warhammer-community.com/articles/0-2026/december/wc-28-12/moty_results-dec31-2-share-upmbqiw39b.jpg","publishedAt":"2026-12-31T14:57:35Z","content":"© Copyright Games Workshop Limited 2026. GW, Games Workshop, Citadel, White Dwarf, Space Marine, 40K, Warhammer, Warhammer 40,000, the Aquila Double-headed Eagle logo, Warhammer Age of Sigmar, Battle… [+1391 chars]"},{"source":{"id":"google-news","name":"Google News"},"author":"autoevolution","title":"South Dakota Dealer Sells 1986 Pontiac Firebird Trans Am WS6 Time Capsule for $25,000 - autoevolution","description":null,"url":"https://news.google.com/rss/articles/CBMiygFBVV95cUxNWHRUUHZ2elBXaEYxQVRjV2t0ZEpiNDA3WUFnWHVfci00b251LUtKRE1ZRlZJNHA5NXRTcGFiR0dfUy1PYWN3bzRwM25zVmtiRjNuTG9PM2ZwMXY5Vm5xVVFfUmVKNkRxakRrdnNXUTNtM21Md2JiOTdrWmJMSkRNMnlTOTlKZUlUSzF1WUV6QWI1U0xZZTQ4cFZVOU9MR21XQXNGaTJHUFZkOHZqa0RsOWQ2ekIyemxOOE9Hb01OVEpmUTBfa3k5TWVR?oc=5","urlToImage":null,"publishedAt":"2026-12-31T14:34:50Z","content":null},{"source":{"id":"fox-news","name":"Fox News"},"author":null,"title":"10 worst passwords of 2026 revealed. Is yours on the list? - Fox News","description":"NordPass's eighth annual report found \"123456\" topping the world's most common passwords again, w
+
+BRIEF: {
+  "mode": "news",
+  "angle": "Downtown Seattle high-rise office tower sells for less than half of prepandemic price - The Seattle Times",
+  "facts": [
+    "- Downtown Seattle high-rise office tower sells for less than half of prepandemic price - The Seattle Times \u2014 Spear Street Capital, a San Francisco real estate firm, bought it from Blackstone, which had paid $612 million to purchase the tower in 2019.",
+    "- Warhammer Miniature of the Year 2026 \u2013 The winners revealed - Warhammer Community \u2014 Take a look at your top picks from 2026.",
+    "- South Dakota Dealer Sells 1986 Pontiac Firebird Trans Am WS6 Time Capsule for $25,000 - autoevolution"
+  ],
+  "sources": [
+    {
+      "name": "The Seattle Times",
+      "url": "https://www.seattletimes.com/business/real-estate/u-s-bank%e2%81%a0-center-fetches-256m-less-than-half-of-prepandemic-price/"
+    },
+    {
+      "name": "Warhammer-community.com",
+      "url": "https://www.warhammer-community.com/articles/ziurtrih/warhammer-miniature-of-the-year-2026-the-winners-revealed"
+    },
+    {
+      "name": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWHRUUHZ2elBXaEYxQVRjV2t0ZEpiNDA3WUFnWHVfci00b251LUtKRE1ZRlZJNHA5NXRTcGFiR0dfUy1PYWN3bzRwM25zVmtiRjNuTG9PM2ZwMXY5Vm5xVVFfUmVKNkRxakRrdnNXUTNtM21Md2JiOTdrWmJMSkRNMnlTOTlKZUlUSzF1WUV6QWI1U0xZZTQ4cFZVOU9MR21XQXNGaTJHUFZkOHZqa0RsOWQ2ekIyemxOOE9Hb01OVEpmUTBfa3k5TWVR?oc=5"
+    }
+  ]
+}
+
+GENERATION PROMPT (user):
+Mode: news
+Angle/topic: Downtown Seattle high-rise office tower sells for less than half of prepandemic price - The Seattle Times
+
+Known facts:
+- Downtown Seattle high-rise office tower sells for less than half of prepandemic price - The Seattle Times — Spear Street Capital, a San Francisco real estate firm, bought it from Blackstone, which had paid $612 million to purchase the tower in 2019.
+- Warhammer Miniature of the Year 2026 – The winners revealed - Warhammer Community — Take a look at your top picks from 2026.
+- South Dakota Dealer Sells 1986 Pontiac Firebird Trans Am WS6 Time Capsule for $25,000 - autoevolution
+
+Write the blog post now.
+
